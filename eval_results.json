@@ -1,0 +1,40 @@
+{
+ "svm_only": {
+  "real_scams_caught": 0.8888888888888888,
+  "phone_scams": 1,
+  "fa_real_legit": 1,
+  "fa_lookalike": 2
+ },
+ "hybrid_flagged": {
+  "real_scams_caught": 0.9444444444444444,
+  "phone_scams": 2,
+  "fa_real_legit": 1,
+  "fa_lookalike": 3
+ },
+ "hybrid_scam_only": {
+  "real_scams_caught": 0.8518518518518519,
+  "phone_scams": 1,
+  "fa_real_legit": 0,
+  "fa_lookalike": 0
+ },
+ "precision_real_plus_lookalike": 0.9298245614035088,
+ "recall_all_real": 0.9464285714285714,
+ "type_accuracy": 0.6226415094339622,
+ "type_n": 53,
+ "recall_en": [
+  49,
+  52
+ ],
+ "recall_lt": [
+  3,
+  3
+ ],
+ "recall_ru": [
+  1,
+  1
+ ],
+ "ms_mean": 7.60983606557377,
+ "ms_p95": 11.5,
+ "warning_sign_coverage": 1.0,
+ "languages_detected": 0.9836065573770492
+}

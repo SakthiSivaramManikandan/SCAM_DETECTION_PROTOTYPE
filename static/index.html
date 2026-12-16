@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#1F5F8F">
+<title>ScamHelp – check a suspicious message</title>
+<link rel="manifest" href="/static/manifest.json">
+<link rel="icon" href="/static/icon.svg">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="top">
+  <a href="#home" class="brand" data-go="home"><img src="/static/icon.svg" alt="" width="28" height="28"> ScamHelp</a>
+  <span class="sub">for international students in Lithuania</span>
+  <span id="offline" class="offline" hidden>Offline</span>
+</header>
+
+<main>
+  <!-- HOME -->
+  <section id="home" class="screen">
+    <div id="alerts"></div>
+    <h1>Got a message or call that feels wrong?</h1>
+    <p class="lead">Check it here. No account needed, and nothing you paste is stored.</p>
+    <div class="actions">
+      <button class="big" data-go="check"><span class="ic">✉</span><span><b>Check a message</b><small>Paste the text of an SMS, chat or email</small></span></button>
+      <button class="big" data-go="shot"><span class="ic">▣</span><span><b>Upload a screenshot</b><small>When you cannot copy the text</small></span></button>
+      <button class="big" data-go="call"><span class="ic">☎</span><span><b>I got a call</b><small>Answer four short questions</small></span></button>
+    </div>
+    <div class="links">
+      <button class="link" data-go="guide">Scam guide</button>
+      <button class="link danger" data-help="paid">I was scammed – what now?</button>
+    </div>
+  </section>
+
+  <!-- CHECK TEXT -->
+  <section id="check" class="screen" hidden>
+    <button class="back" data-go="home">← Back</button>
+    <h2>Check a message</h2>
+    <label for="msg">Paste the message (English, Lithuanian or Russian)</label>
+    <textarea id="msg" rows="7" maxlength="2000" placeholder="Paste the message here…"></textarea>
+    <div class="row"><span id="count" class="muted">0 / 2000</span></div>
+    <label for="channel">Where did it come from?</label>
+    <select id="channel">
+      <option value="sms">SMS</option><option value="whatsapp">WhatsApp</option><option value="telegram">Telegram</option>
+      <option value="messenger">Facebook Messenger</option><option value="email">Email</option><option value="other">Other</option>
+    </select>
+    <p id="checkErr" class="err" hidden></p>
+    <button id="checkBtn" class="primary">Check message</button>
+  </section>
+
+  <!-- SCREENSHOT -->
+  <section id="shot" class="screen" hidden>
+    <button class="back" data-go="home">← Back</button>
+    <h2>Upload a screenshot</h2>
+    <label for="file">PNG or JPEG, up to 10 MB</label>
+    <input id="file" type="file" accept="image/png,image/jpeg">
+    <p id="shotErr" class="err" hidden></p>
+    <div id="shotText" hidden>
+      <label for="shotMsg">This is the text we read. Correct it if needed:</label>
+      <textarea id="shotMsg" rows="7" maxlength="2000"></textarea>
+      <button id="shotBtn" class="primary">Check this text</button>
+    </div>
+  </section>
+
+  <!-- CALL -->
+  <section id="call" class="screen" hidden>
+    <button class="back" data-go="home">← Back</button>
+    <h2>I got a call</h2>
+    <label for="who">1. Who did the caller say they were?</label>
+    <select id="who">
+      <option value="police">Police</option><option value="migration">Migration Department</option><option value="bank">My bank</option>
+      <option value="embassy">My embassy</option><option value="courier">Courier company</option><option value="employer">An employer</option>
+      <option value="relative">A relative</option><option value="tech">Technical support</option><option value="other">Someone else</option>
+    </select>
+    <fieldset><legend>2. What did they want?</legend>
+      <label class="chk"><input type="checkbox" value="money"> Me to pay money</label>
+      <label class="chk"><input type="checkbox" value="move_money"> Me to move money to another account</label>
+      <label class="chk"><input type="checkbox" value="code"> A code, PIN or Smart-ID confirmation</label>
+      <label class="chk"><input type="checkbox" value="personal_data"> My personal data or documents</label>
+      <label class="chk"><input type="checkbox" value="remote_access"> Me to install an app</label>
+    </fieldset>
+    <label class="chk"><input type="checkbox" id="urgent"> 3. They said it was urgent</label>
+    <label for="details">4. Anything else they said (optional)</label>
+    <textarea id="details" rows="3" maxlength="1500"></textarea>
+    <button id="callBtn" class="primary">Check the call</button>
+  </section>
+
+  <!-- RESULT -->
+  <section id="result" class="screen" hidden>
+    <button class="back" data-go="home">← New check</button>
+    <div id="verdict" class="verdict"></div>
+    <div class="card" id="signsCard"><h3>Warning signs</h3><ul id="signs"></ul></div>
+    <div class="card"><h3>What this means</h3><p id="explain"></p><p id="explainMore" class="muted"></p>
+      <details id="trBox" hidden><summary>English translation</summary><p id="translation"></p></details></div>
+    <div class="card" id="stepsCard"><h3>What to do now</h3><ol id="steps"></ol></div>
+    <div class="card" id="afterCard">
+      <h3>Already responded?</h3>
+      <div class="pills">
+        <button data-help="paid">I already paid</button>
+        <button data-help="shared_code">I shared a code</button>
+        <button data-help="shared_data">I shared personal data</button>
+      </div>
+    </div>
+    <div class="row gap">
+      <button id="warnBtn" class="secondary">Warn other students</button>
+      <button id="copyBtn" class="secondary">Copy case summary</button>
+    </div>
+    <p id="reminder" class="reminder" hidden></p>
+  </section>
+
+  <!-- HELP -->
+  <section id="help" class="screen" hidden>
+    <button class="back" id="helpBack">← Back</button>
+    <h2 id="helpTitle">What to do now</h2>
+    <ol id="helpSteps" class="steps"></ol>
+    <h3>Who to contact</h3>
+    <div id="helpContacts"></div>
+  </section>
+
+  <!-- REPORT -->
+  <section id="report" class="screen" hidden>
+    <button class="back" data-go="result">← Back</button>
+    <h2>Warn other students</h2>
+    <p>The university’s international office will see this anonymised report and can warn other students. Names, numbers and codes are removed:</p>
+    <pre id="masked"></pre>
+    <p class="muted">Scam type: <b id="repType"></b> · Channel: <b id="repChannel"></b></p>
+    <div class="row gap"><button id="repYes" class="primary">Send report</button><button class="secondary" data-go="result">Cancel</button></div>
+    <p id="repDone" class="ok" hidden>Thank you. Your report was sent.</p>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" class="screen" hidden>
+    <button class="back" data-go="home">← Back</button>
+    <h2>Scam guide</h2>
+    <p class="muted">Works offline once opened.</p>
+    <div id="guideList"></div>
+  </section>
+
+  <div id="busy" class="busy" hidden><div class="spinner"></div><p id="busyText">Checking…</p></div>
+</main>
+<footer class="foot">Prototype · VDU term paper · No check is 100% reliable.</footer>
+<script src="/static/app.js"></script>
+</body>
+</html>

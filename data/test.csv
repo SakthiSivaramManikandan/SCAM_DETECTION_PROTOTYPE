@@ -1,0 +1,63 @@
+id,text,label,scam_type,channel,language,source
+REAL-001,[USPost-Support] : We failed to ship your package for address issue.Make a confirmation of your address to redeliver. https://xtjhkl.com/,scam,delivery_phishing,sms,en,real_public_ncsu
+REAL-002,"notice / Your package is waiting for delivery to your address, you have to pay the cost to complete the delivery process by clicking on the link: https://ni-digitalmarketing.com/gov/",scam,delivery_phishing,sms,en,real_public_ncsu
+REAL-003,"Your courier cannot be delivered due to an incomplete house number, please update your information via the link. https://vems1e.net",scam,delivery_phishing,sms,en,real_public_ncsu
+REAL-004,Your package arrives at the Cyprus Post Office tomorrow.Confirm delivery: https://51.fi/aJzP Cyprus Post Office,scam,delivery_phishing,sms,en,real_public_ncsu
+REAL-005,Postal reminder: Please handle the wrong address for your package and we will arrange for delivery as soon as possible. https://www.us-psfhne.us,scam,delivery_phishing,sms,en,real_public_ncsu
+REAL-006,"Your package is scheduled for tomorrow 09.08.2022, please pay the customs fees: https://rmtrackid-b86f36.ingress-baronn.ewp.live/uk/",scam,delivery_phishing,sms,en,real_public_ncsu
+REAL-007,"U.P.S: You've missed our delivery, for the redelivery of your parcel, please visit : https://tt.vg to pay the delivery costs (1.99 CAD).",scam,delivery_phishing,sms,en,real_public_ncsu
+REAL-008,"[Australia Post] - Dear user, your package has not been picked up for 7 days, please update the information in time for delivery: aus.postaus-worldwide.com",scam,delivery_phishing,sms,en,real_public_ncsu
+REAL-009,"[Postal Service] Your delivery address is incorrect and we cannot deliver it, please update the delivery address timely. https://upssuers.com",scam,delivery_phishing,sms,en,real_public_ncsu
+REAL-010,"GW92_INSPM : Your parcel was redirected to our sorting centre, as nobody was home to sign. To organise redelivery, visit: auspost-on.line.pm/?id=missed-delivery",scam,delivery_phishing,sms,en,real_public_ncsu
+REAL-011,U.SPS : Delivery of your package will be held until the change of address is confirmed. Please apply online. : cm80367.tw1.ru/Delivery/,scam,delivery_phishing,sms,en,real_public_ncsu
+REAL-012,Amazon: Your package has a $1.90 unpaid fee. To pay this visit https://amazon-deliveryhub.com If this is not paid the package will be returned to sender. route:1,scam,delivery_phishing,sms,en,real_public_ncsu
+REAL-013,AusPost: Simon attempted to deliver your parcel today but was unsuccessful. Please re-schedule your delivery at: https://redeliverystatus.com,scam,delivery_phishing,sms,en,real_public_ncsu
+REAL-014,Posta romana: We cannot deliver the package due to invalid address. Please change your address for timely delivery. check: https://pfiff.link/romanaPST,scam,delivery_phishing,sms,en,real_public_ncsu
+REAL-015,"Evri: Sorry our driver Matthew missed you today. To rebook your par ce l, proceed via: my.evri-rebook-slot.com",scam,delivery_phishing,sms,en,real_public_ncsu
+REAL-016,"[Postal Express]-Your package address is unreadable, postal staff cannot deliver to your door, pls update it in time https://canadan.live/post35",scam,delivery_phishing,sms,en,real_public_ncsu
+REAL-017,DHL EXPRESS: Your package is awaiting delivery You must pay the shipping cost https://pxlme.me/DHL.EXPRESS.DELIVERY,scam,delivery_phishing,sms,en,real_public_ncsu
+REAL-018,informs You That Your Shipment Number US-893765 Is Still Waiting For Confirmation Link : https://bit.ly/3yhcKtq,scam,delivery_phishing,sms,en,real_public_ncsu
+REAL-019,Υоur расkаgе hаѕ а 2‚00 USD unраіd .То рау thіѕ nоw vіѕіt: https://ups-tracking.eu Іf уоu dо nоt рау thіѕ уоur расkаgе wіll bе rеturnеd bасk tо ѕеndеr,scam,delivery_phishing,sms,en,real_public_ncsu
+REAL-020,"Тук-тук, это доставка! Вот ваш фискальный чек: https://hm.ru/5bXKAJ",scam,delivery_phishing,sms,ru,real_public_ncsu
+REAL-021,BOA BANK: TO REGAIN ACCESS YOUR ACCOUNT FOLLOW HERE https://ko.gl/dsrCQ AND CONFRIM YOUR DC PIN,scam,authority_impersonation,sms,en,real_public_ncsu
+REAL-022,"You have received Tax Refund of $9,345.00 Ref-ID8737373. To claim it visit wisemenit.com/",scam,authority_impersonation,sms,en,real_public_ncsu
+REAL-023,A NEW device has been registered on your account on 15-09-22. Not you? Visit https://review-new-update.com REF ID: 125413,scam,authority_impersonation,sms,en,real_public_ncsu
+REAL-024,"[email protected] / M&T Bank / M&T (#716187): For security reasons, We have Iocked your account. Please visit https://cya.nz/4Qso to verify your details and unlock your account or call us.",scam,authority_impersonation,sms,en,real_public_ncsu
+REAL-025,ATO: you are entitled to a tax refund. Complete the refund on our website: https://ato-au.online/aus/online/62g5a9y7ced734g,scam,authority_impersonation,sms,en,real_public_ncsu
+REAL-026,"SANTANDER: Confirmation. You recently set up a new payee on 23/09. If this was NOT you, please visit: https://authenticate-login-review.web.app",scam,authority_impersonation,sms,en,real_public_ncsu
+REAL-027,MyGov: The bank information in your MYGOV profile has been successfully changed. Not you? you can address this by going to thearchve.com/MyGov1.,scam,authority_impersonation,sms,en,real_public_ncsu
+REAL-028,"Wells Fargo Bank: We have frozen your online access due to failed login attempts from a new device. To reinstate, click here https://support-ref6334.com/?wells",scam,authority_impersonation,sms,en,real_public_ncsu
+REAL-029,SANTANDER: A login attempt from a new device has been flagged. Please secure your account: access-reinstate.com,scam,authority_impersonation,sms,en,real_public_ncsu
+REAL-030,"ATTN: Your NYS Department of Labor account has been funded with $3500,00 claim it. https://sprtnselect.com//my.ny.gov",scam,authority_impersonation,sms,en,real_public_ncsu
+REAL-031,eva Bendigo Bank: URGENT action required due to a suspicious withdrawal of $1099.21 to <NAME>. Visit bendigo-secure-help.com to prevent this action.,scam,authority_impersonation,sms,en,real_public_ncsu
+REAL-032,"This is a fraud alert!Possible unauthorised access to your online banking. Please confirm your Account. For advice,visit https://v.ht/Hsbc-Bank",scam,authority_impersonation,sms,en,real_public_ncsu
+REAL-033,COMMBANK: Payee request for J Smith on your account through Netbank. If this wasn’t you please visit: https://commbank.com-request-ref438.info,scam,authority_impersonation,sms,en,real_public_ncsu
+REAL-034,"Westpc: New device login detected, if it WAS not you, follow: https://unverified-newpayee-au.com/.",scam,authority_impersonation,sms,en,real_public_ncsu
+REAL-035,You added a new recipient <NAME> on 10/05/22 at 08:24am. If this was NOT you BLOCK the payee here: https://notice-review.com/,scam,authority_impersonation,sms,en,real_public_ncsu
+REAL-036,Bendigo Bank: Your account has been suspended. Please visit: banking.bendigobank.log-in.cc/ Bendigo Security Team.,scam,authority_impersonation,sms,en,real_public_ncsu
+REAL-037,FROM BANK: Account is on hold confirm here within 5min: https://ko.gl/SaZyh,scam,authority_impersonation,sms,en,real_public_ncsu
+REAL-038,my-Gov: Our algorithm determined that you are eligible for a refund of 52669. You can request your refund at lindwallelectrical.com.au/ATOLINK.AU,scam,authority_impersonation,sms,en,real_public_ncsu
+REAL-039,""" CommAlert: A New device has been registered for mobile banking. If this was NOT you, Immediately Deregister via cba-support.info """,scam,authority_impersonation,sms,en,real_public_ncsu
+REAL-040,"Тгuist: Yоuг ассоuпt hаs Ьееп геstгiсtеd duе tо susрiсiоus асtivitiеs, fог уоuг sесuгitу visit https://regivrfy.com tо vегifу уоuг iпfо.",scam,authority_impersonation,sms,en,real_public_ncsu
+REAL-041,"45 BTC deposit has been made, login WWW.STACKSCOIN.NET ID: 21615554 PW: bbb1234",scam,investment_scam,sms,en,real_public_ncsu
+REAL-042,"Wallet: You only acquired 0.59045 BTC worth $4,394 by bringing 59 min in the unfinished state confirmation.:https://upsetus.com/bit/bitly/uE Ref.891",scam,investment_scam,sms,en,real_public_ncsu
+REAL-043,"USDT- [btcusa365.com] successfully created account: Jayden password: ad1388 current balance is 2830000.00USDT, please do not share this information with anyone",scam,investment_scam,sms,en,real_public_ncsu
+REAL-044,Coindeal: |Your login has been reset at coindeal.ga (username: <NAME> ) ( p***word: 6283795 ) |Balance: 61.00294 BTC Don't share your details>,scam,investment_scam,sms,en,real_public_ncsu
+REAL-045,"You received 2.956 Btc, to withdraw specify your wallet, download the Windows application http://mbltext.com/s1p | log*n:wegnter pas***d:R2gfd3efw",scam,investment_scam,sms,en,real_public_ncsu
+REAL-046,"【 www.osinsi.com 】 Hi Mike! New account: Rom88, p***word: R66888, current balance: 3,834,521.04 USDT ~~~~ oMqRd",scam,investment_scam,sms,en,real_public_ncsu
+REAL-047,"SEB: Mes pažymėjome jūsų sąskaitą įtartinai veiklai. Spustelėkite sebveikla.com, kad atkurtumėte prieigą",scam,authority_impersonation,sms,lt,real_public_ncsu
+REAL-048,Gaukite pinigų už pardavimą: https://eu-provide.com/EAaMY,scam,delivery_phishing,sms,lt,real_public_ncsu
+REAL-049,Receive funds for the sale: cuti.cc/eBzPc 50,scam,delivery_phishing,sms,en,real_public_ncsu
+REAL-050,PROFIT FROM $572 PER DAY. GET RICH ON OIL IN A CRISIS! CALCULATE Y0UR POSSIBLE PROFITS CLICK HERE: ceqasimo.halusyof.com/0jka?7,scam,investment_scam,sms,en,real_public_ncsu
+REAL-051,We sincerely invite you to join our WS exchange group to share and exchange B-T.C together Earn ¤1000-5000 per day. http://lihi2.cc/rlEbq,scam,investment_scam,sms,en,real_public_ncsu
+REAL-052,Shopper: Now Hiring Part-Time Mystery Shoppers Pay Rate: $295/stores + 0.43 a mile! Apply today on our website https://paw.wf/secretshopper Text STOP to opt-out,scam,job_task_scam,sms,en,real_public_ncsu
+REAL-053,You are eligible for 450 weekly additional survey job. Details here http://mbltext.com/lRR Now.,scam,job_task_scam,sms,en,real_public_ncsu
+REAL-054,"pandora invites you to participate in the daily income of 10,000 pesos http://req.mx/bhczfq62zqwn",scam,job_task_scam,sms,en,real_public_ncsu
+PHONE-001,"<NAME>, download our app for confirmation on your phone! booking.com/App-5jlelVj8m9hm1hQz (this link expires soon)",uncertain,account_phishing,sms,en,collected_phone
+PHONE-002,Užsakymas nr. 02-2026-46118 patvirtintas. Kortelę (-es) galite atsiimti pasirinktoje GAS.,legitimate,legitimate,sms,lt,collected_phone
+PHONE-003,"Sveiki, informuojame, kad 2026-04-07 23:59 baigiasi Jūsų kelionės draudimo sutartis Nr. <ID>. Norėdami ją pratęsti, prašome susisiekti info@gjensidige.lt arba paskambinti telefonu <PHONE> likus ne trumpiau kaip 10 dienų iki draudimo sutarties pabaigos. Nuoširdžiai, „Gjensidige“",legitimate,legitimate,sms,lt,collected_phone
+PHONE-004,"Sveiki, Jusu uzsakytas VDU spausdinimo kuponas (<ID>). Kupono kaina (2 EUR). UAB Novakopa",legitimate,legitimate,sms,lt,collected_phone
+PHONE-005,"Sveiki, siunta <ID> jau EXPRESS MARKET pastomate, Pilenu g. 1, Akademija. PIN-<PIN>. Atsiimti iki 2026.02.24 8:00",legitimate,legitimate,sms,lt,collected_phone
+PHONE-006,"Gautas Baudos kvitas KV-934 uz masinos parkinga uzdraustoje zonoje, perziurekite pranesima naudodami sia nuoroda: https://unipark-e-lt.top",scam,authority_impersonation,sms,lt,collected_phone
+PHONE-007,"Nepraleisk paskutinės progos mokytis nemokamai su UŽT. Vietų skaičius 1250. Konsultuojame kasdien, daugiau info: www.vilniuscoding.lt",legitimate,legitimate,sms,lt,collected_phone
+PHONE-008,"Hey man, sorry to bother you but could you try to log into Getsales again? There is a problem with it and your account got logged out. I wrote this quick doc on how to fix it, but feel free to let me know if you need any help (:",scam,account_phishing,unknown,en,collected_phone

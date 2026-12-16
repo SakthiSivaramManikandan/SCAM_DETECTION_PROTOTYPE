@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ScamHelp – staff</title>
+<link rel="icon" href="/static/icon.svg">
+<link rel="stylesheet" href="/static/style.css">
+<style>
+  main { max-width: 960px; }
+  table { width:100%; border-collapse:collapse; background:#fff; font-size:15px; }
+  th, td { border:1px solid var(--line); padding:6px 8px; text-align:left; vertical-align:top; }
+  th { background:var(--blue2); }
+  .tabs { display:flex; gap:6px; flex-wrap:wrap; margin:10px 0 14px; }
+  .tabs button { background:#fff; border:1px solid var(--line); border-radius:20px; padding:6px 14px; }
+  .tabs button.on { background:var(--blue); color:#fff; border-color:var(--blue); }
+  .grid { display:grid; grid-template-columns:1fr 1fr; gap:8px 14px; }
+  .small { padding:4px 10px; font-size:14px; border-radius:8px; border:1px solid var(--line); background:#fff; }
+  .group { background:#fff; border:1px solid var(--line); border-radius:12px; padding:10px 14px; margin:10px 0; }
+  .group summary { cursor:pointer; font-weight:600; }
+  .group pre { margin:6px 0; }
+  input[type=text], input[type=password] { margin-bottom:4px; }
+</style>
+</head>
+<body>
+<header class="top"><a class="brand" href="/"><img src="/static/icon.svg" alt="" width="28" height="28"> ScamHelp</a><span class="sub">Staff and administration</span>
+  <button id="logout" class="small" style="margin-left:auto" hidden>Sign out</button></header>
+<main>
+  <section id="login" class="card" style="max-width:420px">
+    <h2>Sign in</h2>
+    <label for="u">Username</label><input id="u" type="text" autocomplete="username">
+    <label for="p">Password</label><input id="p" type="password" autocomplete="current-password">
+    <label for="c">6-digit code from your authenticator app</label><input id="c" type="text" inputmode="numeric" maxlength="6">
+    <p id="loginErr" class="err" hidden></p>
+    <button id="loginBtn" class="primary">Sign in</button>
+  </section>
+
+  <section id="panel" hidden>
+    <div class="tabs" id="tabs">
+      <button data-tab="reports" class="on">Reports</button><button data-tab="alerts">Warnings</button>
+      <button data-tab="senders" data-admin>Official senders</button><button data-tab="contacts" data-admin>Contacts</button>
+      <button data-tab="rules" data-admin>Warning-sign rules</button><button data-tab="steps" data-admin>Next steps</button>
+    </div>
+    <div id="view"></div>
+  </section>
+</main>
+<script src="/static/staff.js"></script>
+</body>
+</html>

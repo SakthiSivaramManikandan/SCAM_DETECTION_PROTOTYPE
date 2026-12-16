@@ -1,0 +1,850 @@
+id,text,label,scam_type,channel,language,source
+UCI-04487,have * good weekend.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01583,"Yep, at derek's house now, see you Sunday &lt;3",legitimate,legitimate,sms,en,uci_sms_spam
+SYN-DEL-045,"Jūsų siuntinio paštomato kodas nebegalioja. Gaukite naują kodą už 0,50 EUR: https://pastomatas-kodas.com",scam,delivery_phishing,sms,lt,synthetic
+UCI-03771,Love it! The girls at the office may wonder why you are smiling but sore...,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00618,For my family happiness..,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04340,Just got outta class gonna go gym.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03495,"You are being contacted by our dating service by someone you know! To find out who it is, call from a land line 09050000878. PoBox45W2TG150P",scam,other_spam,sms,en,uci_sms_spam
+SYN-JOB-012,We are an e-commerce platform. Your task is to 'boost' products by buying them with your own money; you get the money back plus 15% commission.,scam,job_task_scam,telegram,en,synthetic
+UCI-00307,Jos ask if u wana meet up?,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04401,Juz go google n search 4 qet...,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02303,We can make a baby in yo tho,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03274,Just finished eating. Got u a plate. NOT leftovers this time.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04091,We tried to call you re your reply to our sms for a video mobile 750 mins UNLIMITED TEXT + free camcorder Reply of call 08000930705 Now,scam,other_spam,sms,en,uci_sms_spam
+UCI-05214,K.k.how is your business now?,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-05385,Good day to You too.Pray for me.Remove the teeth as its painful maintaining other stuff.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01458,CLAIRE here am havin borin time & am now alone U wanna cum over 2nite? Chat now 09099725823 hope 2 C U Luv CLAIRE xx Calls£1/minmoremobsEMSPOBox45PO139WA,scam,other_spam,sms,en,uci_sms_spam
+UCI-01108,From someone not to smoke when every time I've smoked in the last two weeks is because of you calling or texting me that you wanted to smoke,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02060,He didn't see his shadow. We get an early spring yay,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01123,Ok.ok ok..then..whats ur todays plan,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-05195,"It's wylie, you in tampa or sarasota?",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-05378,I don't want you to leave. But i'm barely doing what i can to stay sane. fighting with you constantly isn't helping.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-05464,Txt: CALL to No: 86888 & claim your reward of 3 hours talk time to use from your phone now! Subscribe6GBP/mnth inc 3hrs 16 stop?txtStop www.gamb.tv,scam,other_spam,sms,en,uci_sms_spam
+SYN-AUT-053,"Здравствуйте, вас беспокоит полиция Литвы. На ваше имя пытаются оформить кредит. Чтобы его остановить, войдите в банк через Smart-ID, пока я на линии.",scam,authority_impersonation,call_transcript,ru,synthetic
+UCI-04228,Buy one egg for me da..please:),legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04903,* FREE* POLYPHONIC RINGTONE Text SUPER to 87131 to get your FREE POLY TONE of the week now! 16 SN PoBox202 NR31 7ZS subscription 450pw,scam,other_spam,sms,en,uci_sms_spam
+UCI-00426,Ok. She'll be ok. I guess,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-05220,I accidentally brought em home in the box,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03550,"I got like $ &lt;#&gt; , I can get some more later though. Get whatever you feel like",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04751,"If you're still up, maybe leave the credit card so I can get gas when I get back like he told me to",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02802,Depends on where u going lor.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02876,"Idk. You keep saying that you're not, but since he moved, we keep butting heads over freedom vs. responsibility. And i'm tired. I have so much other shit to deal with that i'm barely keeping myself together once this gets added to it.",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00672,"SMS. ac sun0819 posts HELLO:""You seem cool, wanted to say hi. HI!!!"" Stop? Send STOP to 62468",scam,other_spam,sms,en,uci_sms_spam
+UCI-03641,He's really into skateboarding now despite the fact that he gets thrown off of it and winds up with bandages and shit all over his arms every five minutes,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01938,"The fact that you're cleaning shows you know why i'm upset. Your priority is constantly ""what i want to do,"" not ""what i need to do.""",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03438,Then what about further plan?,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00107,"Aight, I'll hit you up when I get some cash",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00594,You still at grand prix?,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04432,2mro i am not coming to gym machan. Goodnight.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-05399,That's necessarily respectful,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-05015,Hello boytoy ! Geeee ... I'm missing you today. I like to send you a tm and remind you I'm thinking of you ... And you are loved ... *loving kiss*,legitimate,legitimate,sms,en,uci_sms_spam
+SYN-LEG-115,"Привет, перевёл тебе 15 EUR за билеты в кино.",legitimate,legitimate,telegram,ru,synthetic
+UCI-05315,My sister going to earn more than me da.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04560,Think + da. You wil do.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03575,Yeah sure I'll leave in a min,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-05412,"Daddy, shu shu is looking 4 u... U wan me 2 tell him u're not in singapore or wat?",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03955,I probably won't eat at all today. I think I'm gonna pop. How was your weekend? Did u miss me?,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01669,"Yes..but they said its IT.,",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01756,Really good:)dhanush rocks once again:),legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01429,"Tell you what, if you make a little spreadsheet and track whose idea it was to smoke to determine who ""smokes too much"" for the entire month of february, I'll come up",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03370,Sorry i've not gone to that place. I.ll do so tomorrow. Really sorry.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01405,Actually getting ready to leave the house.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02259,Sad story of a Man - Last week was my b'day. My Wife did'nt wish me. My Parents forgot n so did my Kids . I went to work. Even my Colleagues did not wish.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01828,Hey gorgeous man. My work mobile number is. Have a good one babe. Squishy Mwahs.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04989,Which channel:-):-):):-).,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04947,I'm already back home so no probably not,legitimate,legitimate,sms,en,uci_sms_spam
+SYN-INV-032,Our platform is regulated by the Bank of Lithuania (license No. 5521). Invest with confidence and earn 25% monthly.,scam,investment_scam,facebook_post,en,synthetic
+UCI-01454,Stupid.its not possible,legitimate,legitimate,sms,en,uci_sms_spam
+SYN-LEG-099,"VDU Career Centre: job fair on 25 November in the main hall. Bring your CV, more than 40 companies are coming.",legitimate,legitimate,email,en,synthetic
+UCI-04045,"Yes, my reg is  Ciao!",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02950,at bruce b downs &amp; fletcher now,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00752,You have an important customer service announcement from PREMIER.,scam,other_spam,sms,en,uci_sms_spam
+UCI-01795,How much i gave to you. Morning.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03818,This is my number by vivek..,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00625,"Nah it's straight, if you can just bring bud or drinks or something that's actually a little more useful than straight cash",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01408,Then we gotta do it after that,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-05231,It means u could not keep ur words.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01891,Ok but knackered. Just came home and went to sleep! Not good at this full time work lark.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04974,Oops I was in the shower when u called. Hey a parking garage collapsed at university hospital. See I'm not crazy. Stuff like that DOES happen.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-05386,How are you babes. Hope your doing ok. I had a shit nights sleep. I fell asleep at 5.Im knackered and im dreading work tonight. What are thou upto tonight. X,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04136,No need to say anything to me. I know i am an outsider,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01481,Have you always been saying welp?,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04697,A guy who gets used but is too dumb to realize it.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00817,"He has lots of used ones babe, but the model doesn't help. Youi have to bring it over and he'll match it up",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01106,on hen night. Going with a swing,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02379,"Hi, Mobile no.  &lt;#&gt;  has added you in their contact list on www.fullonsms.com It s a great place to send free sms to people For more visit fullonsms.com",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-05051,I will vote for wherever my heart guides me,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-05409,Yup he msg me: is tat yijue? Then i tot it's my group mate cos we meeting today mah... I'm askin if ü leaving earlier or wat mah cos mayb ü haf to walk v far...,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03356,Minimum walk is 3miles a day.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02174,"Hiya, had a good day? Have you spoken to since the weekend?",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00996,Change again... It's e one next to escalator...,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03713,Wat u doing there?,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02724,"Tunde, how are you doing. This is just wishing you a great day. Abiola.",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03624,"Damn, poor zac doesn't stand a chance",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-05009,Go fool dont cheat others ok,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01757,Lmao ok I wont be needing u to do my hair anymore.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03128,Thats cool. i liked your photos. You are very sexy!,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01527,"Wow ... I love you sooo much, you know ? I can barely stand it ! I wonder how your day goes and if you are well, my love ... I think of you and miss you",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03952,Hi dude hw r u da realy mising u today,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00747,"I promise to take good care of you, princess. I have to run now. Please send pics when you get a chance. Ttyl!",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04049,Lol or I could just starve and lose a pound by the end of the day.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02105,Anyway seriously hit me up when you're back because otherwise I have to light up with armand and he always has shit and/or is vomiting,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00190,I jus reached home. I go bathe first. But my sis using net tell u when she finishes k...,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03154,I tagged MY friends that you seemed to count as YOUR friends.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03782,"Dear friends, sorry for the late information. Today is the birthday of our loving Ar.Praveesh. for more details log on to face book and see. Its his number + &lt;#&gt; . Dont miss a delicious treat.",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00253,What you doing?how are you?,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03435,Sending you greetings of joy and happiness. Do have a gr8 evening,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00692,"Sorry to trouble u again. Can buy 4d for my dad again? 1405, 1680, 1843. All 2 big 1 small, sat n sun. Thanx.",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02903,"Bill, as in: Are there any letters for me. i’m expecting one from orange that isn’t a bill but may still say orange on it.",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02325,Ok lor.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04046,If You mean the website. Yes.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04247,Well welp is sort of a semiobscure internet thing,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04072,I've reached home n i bathe liao... U can call me now...,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03256,HI ITS KATE CAN U GIVE ME A RING ASAP XXX,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04925,We can go 4 e normal pilates after our intro...  ,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00501,"Fighting with the world is easy, u either win or lose bt fightng with some1 who is close to u is dificult if u lose - u lose if u win - u still lose.",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00914,Ok lor but not too early. Me still having project meeting now.,legitimate,legitimate,sms,en,uci_sms_spam
+SYN-MUL-038,Need fast money for rent? We pay 120 EUR if you open a Wise account and share the access. Account returned in 2 weeks.,scam,money_mule,facebook_post,en,synthetic
+UCI-05255,Please tell me not all of my car keys are in your purse,legitimate,legitimate,sms,en,uci_sms_spam
+SYN-AUT-012,"Hello, I'm calling from Interpol office Vilnius. A parcel with illegal items was sent using your ID. To prove you are innocent we need a guarantee deposit that will be returned after the investigation.",scam,authority_impersonation,call_transcript,en,synthetic
+UCI-02476,Mm i am on the way to railway,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01673,URGENT! We are trying to contact U. Todays draw shows that you have won a £800 prize GUARANTEED. Call 09050001295 from land line. Claim A21. Valid 12hrs only,scam,other_spam,sms,en,uci_sms_spam
+UCI-00276,Thanx...,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03832,Let's pool our money together and buy a bunch of lotto tickets. If we win I get &lt;#&gt; % u get &lt;#&gt; %. Deal?,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03295,"Beautiful tomorrow never comes.. When it comes, it's already TODAY.. In the hunt of beautiful tomorrow don't waste your wonderful TODAY.. GOODMORNING:)",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00627,How many licks does it take to get to the center of a tootsie pop?,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03553,Lol u still feeling sick?,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00930,money!!! you r a lucky winner ! 2 claim your prize text money 2 88600 over £1million to give away ! ppt150x3+normal text rate box403 w1t1jy,scam,other_spam,sms,en,uci_sms_spam
+UCI-04200,"cmon babe, make me horny, *turn* me on! Txt me your fantasy now babe -) Im hot, sticky and need you now. All replies cost £1.50. 2 cancel send STOP",scam,other_spam,sms,en,uci_sms_spam
+UCI-05120,Are you driving or training?,legitimate,legitimate,sms,en,uci_sms_spam
+SYN-INV-013,Join the 'Baltic Millionaires' club! Invest in our new token before it launches on Binance. Early buyers make 50x.,scam,investment_scam,telegram,en,synthetic
+SYN2-068,SEB: Jusu prisijungimo kodas 418 205. SEB niekada neprašo šio kodo telefonu.,legitimate,legitimate,sms,lt,synthetic
+UCI-03144,Boy; I love u Grl: Hogolo Boy: gold chain kodstini Grl: Agalla Boy: necklace madstini Grl: agalla Boy: Hogli 1 mutai eerulli kodthini! Grl: I love U kano;-),legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04213,Missed call alert. These numbers called but left no message. 07008009200,scam,other_spam,sms,en,uci_sms_spam
+UCI-03998,Bored housewives! Chat n date now! 0871750.77.11! BT-national rate 10p/min only from landlines!,scam,other_spam,sms,en,uci_sms_spam
+SYN-LEG-006,DHL: Your shipment 4718293012 from Germany has cleared customs and will arrive tomorrow. No action needed.,legitimate,legitimate,email,en,synthetic
+UCI-00428,Any pain on urination any thing else?,legitimate,legitimate,sms,en,uci_sms_spam
+SYN-AUT-030,"Hello, Swedbank here. We see someone trying to take a quick credit in your name. To cancel it you must take the loan yourself first and send it to our safe account.",scam,authority_impersonation,call_transcript,en,synthetic
+UCI-04214,I attended but nothing is there.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02665,He remains a bro amongst bros,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01944,I got lousy sleep. I kept waking up every 2 hours to see if my cat wanted to come in. I worry about him when its cold :(,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03293,Dear good morning how you feeling dear,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03773,Does uncle timi help in clearing cars,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-05141,Oh shut it. Omg yesterday I had a dream that I had 2 kids both boys. I was so pissed. Not only about the kids but them being boys. I even told mark in my dream that he was changing diapers cause I'm not getting owed in the face.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03351,Sorry i cant take your call right now. It so happens that there r 2waxsto do wat you want. She can come and ill get her medical insurance. And she'll be able to deliver and have basic care. I'm currently shopping for the right medical insurance for her. So just give me til friday morning. Thats when i.ll see the major person that can guide me to the right insurance.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00815,"U were outbid by simonwatson5120 on the Shinco DVD Plyr. 2 bid again, visit sms. ac/smsrewards 2 end bid notifications, reply END OUT",scam,other_spam,sms,en,uci_sms_spam
+UCI-04521,What to think no one saying clearly. Ok leave no need to ask her. I will go if she come or not,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00580,"Arngd marriage is while u r walkin unfortuntly a snake bites u. bt love marriage is dancing in frnt of d snake &amp; sayin Bite me, bite me.",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02114,"Yeah, don't go to bed, I'll be back before midnight",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01840,Are we doing the norm tomorrow? I finish just a 4.15 cos of st tests. Need to sort library stuff out at some point tomo - got letter from today - access til end march so i better get move on!,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03091,Am going to take bath ill place the key in window:-),legitimate,legitimate,sms,en,uci_sms_spam
+SYN-DEL-025,"Hello, delivery service here. Your parcel was sent to the wrong locker. Click to choose the correct one and confirm with a small payment: https://locker-change.com",scam,delivery_phishing,sms,en,synthetic
+UCI-02563,"Yeah I am, so I'll leave maybe 7ish?",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-05382,Its sunny in california. The weather's just cool,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02902,Ur cash-balance is currently 500 pounds - to maximize ur cash-in now send CASH to 86688 only 150p/msg. CC: 08718720201 PO BOX 114/14 TCR/W1,scam,other_spam,sms,en,uci_sms_spam
+UCI-01598,URGENT! Your Mobile number has been awarded with a £2000 prize GUARANTEED. Call 09061790121 from land line. Claim 3030. Valid 12hrs only 150ppm,scam,other_spam,sms,en,uci_sms_spam
+UCI-01834,When should I come over?,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02593,"My friend just got here and says he's upping his order by a few grams (he's got $ &lt;#&gt; ), when can you get here?",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00696,Good. Good job. I like entrepreneurs,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01855,They did't play one day last year know even though they have very good team.. Like india.,legitimate,legitimate,sms,en,uci_sms_spam
+SYN-MUL-018,"Bro, just open a Paysera account with your residence permit and give me the login. I pay 100 EUR now and 50 EUR every month.",scam,money_mule,whatsapp,en,synthetic
+UCI-03172,Still otside le..u come 2morrow maga..,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04934,Once free call me sir.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04951,Hi its me you are probably having too much fun to get this message but i thought id txt u cos im bored! and james has been farting at me all night,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02540,Hmmm:)how many players selected?,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02405,Please give it 2  or i will pick it up on Tuesday evening about 8 if that is ok.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-05204,WOT STUDENT DISCOUNT CAN U GET ON BOOKS?,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02579,Erm. I thought the contract ran out the4th of october.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00910,"January Male Sale! Hot Gay chat now cheaper, call 08709222922. National rate from 1.5p/min cheap to 7.8p/min peak! To stop texts call 08712460324 (10p/min)",scam,other_spam,sms,en,uci_sms_spam
+UCI-02347,Its posible dnt live in  &lt;#&gt; century cm frwd n thnk different,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01758,"Miss ya, need ya, want ya, love ya.",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02104,Its a site to simulate the test. It just gives you very tough questions to test your readiness.,legitimate,legitimate,sms,en,uci_sms_spam
+SYN-AUT-033,Your Lithuanian phone number will be disconnected today because your ID was not verified. Press 1 to verify with an operator.,scam,authority_impersonation,call_transcript,en,synthetic
+UCI-02075,Yar lor actually we quite fast... Cos da ge slow wat... Haha...,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04415,How stupid to say that i challenge god.You dont think at all on what i write instead you respond immed.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04907,Will you come online today night,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03457,Ok. I.ll do you right later.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01182,You flippin your shit yet?,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02993,K.i did't see you.:)k:)where are you now?,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02845,Today iZ Yellow rose day. If u love my frndship give me 1 misscall &amp; send this to ur frndZ &amp; See how many miss calls u get. If u get 6missed U marry ur Lover.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01240,Hope you are having a great new semester. Do wish you the very best. You are made for greatness.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02414,Lol please do. Actually send a pic of yourself right now. I wanna see. Pose with a comb and hair dryer or something.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04148,Pls help me tell sura that i'm expecting a battery from hont. And that if should pls send me a message about how to download movies. Thanks,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00387,Customer place i will call you.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00055,Do you know what Mallika Sherawat did yesterday? Find out now @  &lt;URL&gt;,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04395,Baaaaaaaabe! Wake up ! I miss you ! I crave you! I need you!,legitimate,legitimate,sms,en,uci_sms_spam
+SYN-REN-048,Prabangi studija Vilniuje už 199 EUR. Savininkas išvyko į Kanadą. Užstatas per saugią platformą: https://nuoma-escrow.com,scam,rental_fraud,facebook_post,lt,synthetic
+UCI-01387,All e best 4 ur exam later.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00984,LOOK AT THE FUCKIN TIME. WHAT THE FUCK YOU THINK IS UP,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01699,"Free msg. Sorry, a service you ordered from 81303 could not be delivered as you do not have sufficient credit. Please top up to receive the service.",scam,other_spam,sms,en,uci_sms_spam
+UCI-04015,"Sorry, I can't text &amp; drive coherently, see you in twenty",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02365,Ok then no need to tell me anything i am going to sleep good night,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00678,"Piggy, r u awake? I bet u're still sleeping. I'm going 4 lunch now...",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03917,Ok. C u then.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01223,Teach me apps da. When you come to college.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02645,My friends use to call the same.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03638,You know what hook up means right?,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00644,Ya very nice. . .be ready on thursday,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03525,Yeah that'd pretty much be the best case scenario,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03194,I will lick up every drop :) are you ready to use your mouth as well?,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01970,You have won a guaranteed £200 award or even £1000 cashto claim UR award call free on 08000407165 (18+) 2 stop getstop on 88222 PHP,scam,other_spam,sms,en,uci_sms_spam
+UCI-01336,"Sometimes we put walls around our hearts,not just to be safe from getting hurt.. But to find out who cares enough to break the walls &amp; get closer.. GOODNOON:)",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03432,Yeah if we do have to get a random dude we need to change our info sheets to PARTY  &lt;#&gt; /7 NEVER STUDY just to be safe,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04713,Thats cool princess! I will cover your face in hot sticky cum :),legitimate,legitimate,sms,en,uci_sms_spam
+UCI-05550,"No, I was trying it all weekend ;V",legitimate,legitimate,sms,en,uci_sms_spam
+SYN-JOB-003,"Welcome to the team! Today you completed 3 tasks and earned 18 EUR. To unlock the next level of tasks with higher commission, top up 100 EUR to your work account.",scam,job_task_scam,telegram,en,synthetic
+UCI-02491,Dun b sad.. It's over.. Dun thk abt it already. Concentrate on ur other papers k.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02236,"""Si.como no?!listened2the plaid album-quite gd&the new air1 which is hilarious-also boughtbraindancea comp.ofstuff on aphexs ;abel,u hav2hear it!c u sn xxxx""",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04933,Match started.india  &lt;#&gt;  for 2,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03421,"As a valued customer, I am pleased to advise you that following recent review of your Mob No. you are awarded with a £1500 Bonus Prize, call 09066368470",scam,other_spam,sms,en,uci_sms_spam
+UCI-02158,"Sad story of a Man - Last week was my b'day. My Wife did'nt wish me. My Parents forgot n so did my Kids . I went to work. Even my Colleagues did not wish. As I entered my cabin my PA said, '' Happy B'day Boss !!''. I felt special. She askd me 4 lunch. After lunch she invited me to her apartment. We went there. She said,'' do u mind if I go into the bedroom for a minute ? '' ''OK'', I sed in a sexy mood. She came out 5 minuts latr wid a cake...n My Wife, My Parents, My Kidz, My Friends n My Colleagues. All screaming.. SURPRISE !! and I was waiting on the sofa.. ... ..... ' NAKED...!",legitimate,legitimate,sms,en,uci_sms_spam
+SYN-DEL-024,Lithuanian Post: we have a registered letter for you from the Migration Department. Pay delivery 1.10 EUR to receive it: https://post-lt-letter.com,scam,delivery_phishing,sms,en,synthetic
+UCI-04885,For many things its an antibiotic and it can be used for chest abdomen and gynae infections even bone infections.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03207,At home also.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00916,I could ask carlos if we could get more if anybody else can chip in,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01363,What does the dance river do?,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00778,"""Hi its Kate it was lovely to see you tonight and ill phone you tomorrow. I got to sing and a guy gave me his card! xxx""",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00814,I borrow ur bag ok.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03447,"Mon okie lor... Haha, best is cheap n gd food la, ex oso okie... Depends on whether wana eat western or chinese food... Den which u prefer... ",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01109,No you'll just get a headache trying to figure it out. U can trust me to do the math. I promise. O:-),legitimate,legitimate,sms,en,uci_sms_spam
+SYN-LEG-078,Luminor: Jūsų indėlio sutartis baigiasi 2026-12-15. Daugiau informacijos internetinėje bankininkystėje.,legitimate,legitimate,email,lt,synthetic
+UCI-01237,How much are we getting?,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02507,Who u talking about?,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00974,what is your account number?,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01366,"HOT LIVE FANTASIES call now 08707509020 Just 20p per min NTT Ltd, PO Box 1327 Croydon CR9 5WB 0870..k",scam,other_spam,sms,en,uci_sms_spam
+UCI-02360,"Spook up your mob with a Halloween collection of a logo & pic message plus a free eerie tone, txt CARD SPOOK to 8007 zed 08701417012150p per logo/pic",scam,other_spam,sms,en,uci_sms_spam
+UCI-02795,"The affidavit says  &lt;#&gt;  E Twiggs St, division g, courtroom  &lt;#&gt; , &lt;TIME&gt;  AM. I'll double check and text you again tomorrow",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02858,Today i'm not workin but not free oso... Gee... Thgt u workin at ur fren's shop ? ,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00126,"Good stuff, will do.",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02398,Neshanth..tel me who r u?,legitimate,legitimate,sms,en,uci_sms_spam
+SYN-REN-034,"Bright room with balcony, 160 EUR, Kaunas. Payment via crypto (USDT) is accepted and preferred. Message for wallet address.",scam,rental_fraud,telegram,en,synthetic
+UCI-03171,"Mah b, I'll pick it up tomorrow",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00759,U should have made an appointment,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04770,watever reLation u built up in dis world only thing which remains atlast iz lonlines with lotz n lot memories! feeling..,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-05307,"""Hi missed your Call and my mumHas beendropping red wine all over theplace! what is your adress?""",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04258,important information 4 orange user . today is your lucky day!2find out why log onto http://www.urawinner.com THERE'S A FANTASTIC SURPRISE AWAITING YOU!,scam,other_spam,sms,en,uci_sms_spam
+UCI-03635,Its a big difference.  &lt;#&gt;  versus  &lt;#&gt;  every  &lt;#&gt; hrs,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-05349,No sir. That's why i had an 8-hr trip on the bus last week. Have another audition next wednesday but i think i might drive this time.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02066,Cos daddy arranging time c wat time fetch ü mah...,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-05034,"* Was really good to see you the other day dudette, been missing you!",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04883,As usual u can call me ard 10 smth.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02776,We confirm eating at esplanade?,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04960,"What i mean was i left too early to check, cos i'm working a 9-6.",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03819,74355 XMAS iscoming & ur awarded either £500 CD gift vouchers & free entry 2 r £100 weekly draw txt MUSIC to 87066 TnC,scam,other_spam,sms,en,uci_sms_spam
+UCI-00853,No da if you run that it activate the full version da.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02605,You call times job today ok umma and ask them to speed up,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-05232,"Nope, I'm still in the market",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01274,network operator. The service is free. For T & C's visit 80488.biz,scam,other_spam,sms,en,uci_sms_spam
+UCI-04223,Yo you around? A friend of mine's lookin to pick up later tonight,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00142,"Sir, Waiting for your mail.",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03562,Text BANNEDUK to 89555 to see! cost 150p textoperator g696ga 18+ XXX,scam,other_spam,sms,en,uci_sms_spam
+UCI-04241,"The LAY MAN! Just to let you know you are missed and thought off. Do have a great day. And if you can send me bimbo and ugo's numbers, ill appreciate. Safe",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02603,So when you gonna get rimac access ,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01850,You got job in wipro:)you will get every thing in life in 2 or 3 years.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02437,Btw regarding that we should really try to see if anyone else can be our 4th guy before we commit to a random dude,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04987,That's y u haf 2 keep me busy...,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04970,I will cme i want to go to hos 2morow. After that i wil cme. This what i got from her dear what to do. She didnt say any time,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01722,Am watching house – very entertaining – am getting the whole hugh laurie thing – even with the stick – indeed especially with the stick.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02810,Oh yeah I forgot. U can only take 2 out shopping at once.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01415,So wats ur opinion abt him and how abt is character?,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01217,You have 1 new voicemail. Please call 08719181513.,scam,other_spam,sms,en,uci_sms_spam
+SYN-AUT-002,"Hello, I am calling from Kaunas police, cybercrime unit. Someone used your passport to open a loan at your bank. We need you to confirm the transaction is not yours by logging in with Smart-ID while I stay on the line.",scam,authority_impersonation,call_transcript,en,synthetic
+UCI-00619,I come n pick ü up... Come out immediately aft ur lesson...,legitimate,legitimate,sms,en,uci_sms_spam
+SYN-AUT-038,"Dear foreign national, the Migration Department is updating its records. Failure to confirm your data at https://migris-update.org within 24 hours may lead to cancellation of your permit.",scam,authority_impersonation,email,en,synthetic
+UCI-04138,Just got to  &lt;#&gt;,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02015,Ambrith..madurai..met u in arun dha marrge..remembr?,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03456,No need lar. Jus testing e phone card. Dunno network not gd i thk. Me waiting 4 my sis 2 finish bathing so i can bathe. Dun disturb u liao u cleaning ur room.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01861,"It could work, we'll reach a consensus at the next meeting",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00323,cud u tell ppl im gona b a bit l8 cos 2 buses hav gon past cos they were full & im still waitin 4 1. Pete x,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00166,I place all ur points on e cultures module already.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01220,"True. It is passable. And if you get a high score and apply for phd, you get 5years of salary. So it makes life easier.",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01084,Wat makes some people dearer is not just de happiness dat u feel when u meet them but de pain u feel when u miss dem!!!,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03573,"Yup, leaving right now, be back soon",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04768,Your unique user ID is 1172. For removal send STOP to 87239 customer services 08708034412,scam,other_spam,sms,en,uci_sms_spam
+UCI-03245,Squeeeeeze!! This is christmas hug.. If u lik my frndshp den hug me back.. If u get 3 u r cute:) 6 u r luvd:* 9 u r so lucky;) None? People hate u:,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04345,Hi:)did you asked to waheeda fathima about leave?,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00742,Do well :)all will for little time. Thing of good times ahead:,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03038,Cos darren say ü considering mah so i ask ü...,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04302,Are there TA jobs available? Let me know please cos i really need to start working,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02487,I dont thnk its a wrong calling between us,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04068,"You are being contacted by our Dating Service by someone you know! To find out who it is, call from your mobile or landline 09064017305 PoBox75LDNS7 ",scam,other_spam,sms,en,uci_sms_spam
+UCI-00675,"I've got  &lt;#&gt; , any way I could pick up?",legitimate,legitimate,sms,en,uci_sms_spam
+SYN-MUL-035,"Dear partner, transfer received. Now send 4,500 EUR to the account in Hong Kong. Keep 225 EUR as your commission. Do it within 1 hour.",scam,money_mule,email,en,synthetic
+UCI-03932,Nooooooo I'm gonna be bored to death all day. Cable and internet outage.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01375,"500 New Mobiles from 2004, MUST GO! Txt: NOKIA to No: 89545 & collect yours today!From ONLY £1 www.4-tc.biz 2optout 087187262701.50gbp/mtmsg18 TXTAUCTION",scam,other_spam,sms,en,uci_sms_spam
+UCI-04991,Phony £350 award - Todays Voda numbers ending XXXX are selected to receive a £350 award. If you have a match please call 08712300220 quoting claim code 3100 standard rates app,scam,other_spam,sms,en,uci_sms_spam
+UCI-05330,Sweet heart how are you?,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02463,"Rose needs water, season needs change, poet needs imagination..My phone needs ur sms and i need ur lovely frndship forever....",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02609,Hello madam how are you ?,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00705,True dear..i sat to pray evening and felt so.so i sms'd you in some time...,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00421,Yes:)from last week itself i'm taking live call.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04563,How much u trying to get?,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01338,Then she buying today? Ü no need to c meh...,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-05209,"Babe, I'm answering you, can't you see me ? Maybe you'd better reboot YM ... I got the photo ... It's great !",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04555,Try to do something dear. You read something for exams,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02235,What's your room number again? Wanna make sure I'm knocking on the right door,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02201,Haha... can... But i'm having dinner with my cousin...,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02492,"Greetings me, ! Consider yourself excused.",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03215,"Babe, have you got enough money to pick up bread and milk ? And I'll give you it back when you get home ?",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04470,"Nothing, smsing u n xy lor. Sorry lor da guys neva c u in person but they sort of know u lor. So u wan 2 meet them xy ask me 2 bring u along 4 our next meeting.",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02561,Are you still getting the goods.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02851,She's fine. Good to hear from you. How are you my dear? Happy new year oh.,legitimate,legitimate,sms,en,uci_sms_spam
+SYN2-058,Kauno miesto savivaldybe: parkavimo leidimas gyventojui patvirtintas. Galioja iki 2027-11-16.,legitimate,legitimate,sms,lt,synthetic
+UCI-03533,"Actually, my mobile is full of msg. And i m doing a work online, where i need to send them  &lt;#&gt;  sent msg i wil explain u later.",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02131,Later i guess. I needa do mcat study too.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01230,Jus ans me lar. U'll noe later.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00014,I HAVE A DATE ON SUNDAY WITH WILL!!,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-05183,K sure am in my relatives home. Sms me de. Pls:-),legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00763,Urgent Ur £500 guaranteed award is still unclaimed! Call 09066368327 NOW closingdate04/09/02 claimcode M39M51 £1.50pmmorefrommobile2Bremoved-MobyPOBox734LS27YF,scam,other_spam,sms,en,uci_sms_spam
+UCI-01017,FREE for 1st week! No1 Nokia tone 4 ur mob every week just txt NOKIA to 8007 Get txting and tell ur mates www.getzed.co.uk POBox 36504 W45WQ norm150p/tone 16+,scam,other_spam,sms,en,uci_sms_spam
+SYN2-031,"Hey bro, I accidentally reported your Discord account. Please message this admin quickly so they don't ban you: https://discord-appeal-help.top",scam,account_phishing,messenger,en,synthetic
+UCI-01856,K.:)you are the only girl waiting in reception ah?,legitimate,legitimate,sms,en,uci_sms_spam
+SYN-LEG-004,LP Express: siunta LT992310443LT pristatyta į paštomatą Kaunas Iki Savanorių. Atsiėmimo kodas 773104.,legitimate,legitimate,sms,lt,synthetic
+UCI-04753,Well boy am I glad G wasted all night at applebees for nothing,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00679,Cause I'm not freaky lol,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01797,"Hey, can you tell me blake's address? Carlos wanted me to meet him there but I got lost and he's not answering his phone",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00623,MAKE SURE ALEX KNOWS HIS BIRTHDAY IS OVER IN FIFTEEN MINUTES AS FAR AS YOU'RE CONCERNED,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02854,I doubt you could handle 5 times per night in any case...,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00441,Yes..he is really great..bhaji told kallis best cricketer after sachin in world:).very tough to get out.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00983,"Congrats! 2 mobile 3G Videophones R yours. call 09063458130 now! videochat wid your mates, play java games, Dload polyPH music, noline rentl.",scam,other_spam,sms,en,uci_sms_spam
+UCI-05341,You'd like that wouldn't you? Jerk!,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02669,Wanna get laid 2nite? Want real Dogging locations sent direct to ur mobile? Join the UK's largest Dogging Network. Txt PARK to 69696 now! Nyt. ec2a. 3lp £1.50/msg,scam,other_spam,sms,en,uci_sms_spam
+SYN-JOB-037,"Seasonal work in Norway, fish factory, 3,500 EUR/month. Contract and flights arranged. Deposit 300 EUR for paperwork today.",scam,job_task_scam,facebook_post,en,synthetic
+SYN-AUT-060,"Здравствуйте, это таможня. В посылке на ваше имя найдены запрещённые вещества. Сейчас соединю вас с полицией.",scam,authority_impersonation,call_transcript,ru,synthetic
+UCI-01835,I have a rather prominent bite mark on my right cheek,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00424,URGENT! Your Mobile number has been awarded with a £2000 prize GUARANTEED. Call 09058094455 from land line. Claim 3030. Valid 12hrs only,scam,other_spam,sms,en,uci_sms_spam
+UCI-05369,Just trying to figure out when I'm suppose to see a couple different people this week. We said we'd get together but I didn't set dates,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-05219,Well thats nice. Too bad i cant eat it,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03572,But you dint in touch with me.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02129,Well I'm going to be an aunty!,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00517,Boltblue tones for 150p Reply POLY# or MONO# eg POLY3 1. Cha Cha Slide 2. Yeah 3. Slow Jamz 6. Toxic 8. Come With Me or STOP 4 more tones txt MORE,scam,other_spam,sms,en,uci_sms_spam
+SYN-LEG-056,"Hey, are you coming to the international student party on Friday? It's at the student union, starts at 20:00.",legitimate,legitimate,whatsapp,en,synthetic
+UCI-04526,Cos i was out shopping wif darren jus now n i called him 2 ask wat present he wan lor. Then he started guessing who i was wif n he finally guessed darren lor.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00542,"A famous quote : when you develop the ability to listen to 'anything' unconditionally without losing your temper or self confidence, it means you are ......... 'MARRIED'",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03597,Good morning princess! Happy New Year!,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03779,"Once a fishrman woke early in d mrng. It was very dark. He waited a while &amp; found a sack ful of stones. He strtd throwin thm in2 d sea 2 pass time. Atlast he had jus 1stone, sun rose up &amp; he found out tht those r nt stones, those were diamonds. Moral:""Dont wake up early in d mrng'' GOOD night",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-05373,"Lol, oh you got a friend for the dog ?",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01412,somewhere out there beneath the pale moon light someone think in of u some where out there where dreams come true... goodnite &amp; sweet dreams,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03122,Small problem in auction:)punj now asking tiwary,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02723,It's justbeen overa week since we broke up and already our brains are going to mush!,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04473,3. You have received your mobile content. Enjoy,scam,other_spam,sms,en,uci_sms_spam
+UCI-03282,I tot it's my group mate... Lucky i havent reply... Wat time do ü need to leave... ,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03513,Already one guy loving you:-.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03658,Studying. But i.ll be free next weekend.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04388,S.i'm watching it in live..,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03291,My tuition is at 330. Hm we go for the 1120 to 1205 one? Do you mind?,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04927,"Oh yes, why is it like torture watching england?",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02203,"(And my man carlos is definitely coming by mu tonight, no excuses)",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03353,Call him and say you not coming today ok and tell them not to fool me like this ok,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-05282,"Vikky, come around  &lt;TIME&gt; ..",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00977,Ok i shall talk to him,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03559,No da. . Vijay going to talk in jaya tv,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03762,Was just about to ask. Will keep this one. Maybe that's why you didn't get all the messages we sent you on glo,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00847,My stomach has been thru so much trauma I swear I just can't eat. I better lose weight.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02142,Alright took the morphine. Back in yo.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00723,That is wondar full flim.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00738,Hi. Customer Loyalty Offer:The NEW Nokia6650 Mobile from ONLY £10 at TXTAUCTION! Txt word: START to No: 81151 & get yours Now! 4T&Ctxt TC 150p/MTmsg,scam,other_spam,sms,en,uci_sms_spam
+SYN-MUL-044,Paskolink savo Smart-ID vienai dienai verslo mokėjimui. Sumokėsiu 100 EUR.,scam,money_mule,whatsapp,lt,synthetic
+UCI-02250,"Thanks for your ringtone order, ref number R836. Your mobile will be charged £4.50. Should your tone not arrive please call customer services on 09065069154",scam,other_spam,sms,en,uci_sms_spam
+UCI-00407,All was well until slightly disastrous class this pm with my fav darlings! Hope day off ok. Coffee wld be good as can't stay late tomorrow. Same time + place as always?,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04897,2 and half years i missed your friendship:-),legitimate,legitimate,sms,en,uci_sms_spam
+UCI-05390,NOT MUCH NO FIGHTS. IT WAS A GOOD NITE!!,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04144,"In The Simpsons Movie released in July 2007 name the band that died at the start of the film? A-Green Day, B-Blue Day, C-Red Day. (Send A, B or C)",scam,other_spam,sms,en,uci_sms_spam
+UCI-05443,"By the way, make sure u get train to worc foregate street not shrub hill. Have fun night x",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03321,Eh sorry leh... I din c ur msg. Not sad already lar. Me watching tv now. U still in office?,legitimate,legitimate,sms,en,uci_sms_spam
+SYN-MUL-009,"Hi, we are hiring 'payment processing assistants'. Work from home, use your own bank account, 1,200 EUR/month.",scam,money_mule,email,en,synthetic
+UCI-02980,"Xmas Offer! Latest Motorola, SonyEricsson & Nokia & FREE Bluetooth or DVD! Double Mins & 1000 Txt on Orange. Call MobileUpd8 on 08000839402 or call2optout/4QF2",scam,other_spam,sms,en,uci_sms_spam
+UCI-03697,I am in tirupur.  call you da.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03705,Kent vale lor... Ü wait 4 me there ar?,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01798,Can i get your opinion on something first?,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02695,Hey sexy buns! What of that day? No word from you this morning on YM ... :-( ... I think of you,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02100,"SMS SERVICES. for your inclusive text credits, pls goto www.comuk.net login= ***** unsubscribe with STOP. no extra charge. help:08700469649. PO BOX420. IP4 5WE",scam,other_spam,sms,en,uci_sms_spam
+UCI-01621,"Fuck babe, I miss you sooooo much !! I wish you were here to sleep with me ... My bed is so lonely ... I go now, to sleep ... To dream of you, my love ...",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02474,Ok lor wat time ü finish?,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02172,I wont. So wat's wit the guys,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02192,Thankyou so much for the call. I appreciate your care.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00104,"wow. You're right! I didn't mean to do that. I guess once i gave up on boston men and changed my search location to nyc, something changed. Cuz on my signin page it still says boston.",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04159,It certainly puts things into perspective when something like this happens,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00449,LOL ... Have you made plans for new years?,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-05182,"Babe! I fucking love you too !! You know? Fuck it was so good to hear your voice. I so need that. I crave it. I can't get enough. I adore you, Ahmad *kisses*",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03496,"Wan2 win a Meet+Greet with Westlife 4 U or a m8? They are currently on what tour? 1)Unbreakable, 2)Untamed, 3)Unkempt. Text 1,2 or 3 to 83049. Cost 50p +std text",scam,other_spam,sms,en,uci_sms_spam
+UCI-01266,"Im in inperialmusic listening2the weirdest track ever byleafcutter john-sounds like insects being molested&someone plumbing,remixed by evil men on acid!",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00370,"Cool, text me when you're ready",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04017,In which place i can get rooms cheap:-),legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01178,Just nw i came to hme da..,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00395,Pick you up bout 7.30ish? What time are  and that going?,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02833,Its normally hot mail. Com you see!,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01741,UR GOING 2 BAHAMAS! CallFREEFONE 08081560665 and speak to a live operator to claim either Bahamas cruise of£2000 CASH 18+only. To opt out txt X to 07786200117,scam,other_spam,sms,en,uci_sms_spam
+UCI-04659,This message is from a great Doctor in India:-): 1) Do not drink APPY FIZZ. It contains Cancer causing age,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-05559,No. I meant the calculation is the same. That  &lt;#&gt; units at  &lt;#&gt; . This school is really expensive. Have you started practicing your accent. Because its important. And have you decided if you are doing 4years of dental school or if you'll just do the nmde exam.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02232,"K, wen ur free come to my home and also tel vikky i hav sent mail to him also.. Better come evening il be free today aftr 6pm..:-)",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04451,"Awesome, be there in a minute",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04179,Two teams waiting for some players,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00657,"Sun cant come to earth but send luv as rays. cloud cant come to river but send luv as rain. I cant come to meet U, but can send my care as msg to U. Gud evng",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04718,"K will do, addie &amp; I are doing some art so I'll be here when you get home",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02306,Still in the area of the restaurant. Ill try to come back soon,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-05468,http//tms. widelive.com/index. wml?id=820554ad0a1705572711&first=true¡C C Ringtone¡,scam,other_spam,sms,en,uci_sms_spam
+SYN-JOB-039,Earn 15 EUR for each YouTube channel you subscribe to! Contact our HR on Telegram @hr_julia_baltic,scam,job_task_scam,sms,en,synthetic
+SYN-MUL-019,"We are looking for account holders in the EU. Monthly rent 300 EUR for your bank account. Absolutely safe, many students do it.",scam,money_mule,telegram,en,synthetic
+UCI-02121,"Argh my 3g is spotty, anyway the only thing I remember from the research we did was that province and sterling were the only problem-free places we looked at",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04467,Hey u still at the gym?,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02884,Anything lor is she coming?,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00285,"Yeah I think my usual guy's still passed out from last night, if you get ahold of anybody let me know and I'll throw down",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00289,"My life Means a lot to me, Not because I love my life, But because I love the people in my life, The world calls them friends, I call them my World:-).. Ge:-)..",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04838,....photoshop makes my computer shut down.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03851,I to am looking forward to all the sex cuddling.. Only two more sleeps ,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02191,"Ooh, 4got, i'm gonna start belly dancing in moseley weds 6.30 if u want 2 join me, they have a cafe too. ",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03230,Ur cash-balance is currently 500 pounds - to maximize ur cash-in now send COLLECT to 83600 only 150p/msg. CC: 08718720201 PO BOX 114/14 TCR/W1,scam,other_spam,sms,en,uci_sms_spam
+UCI-04977,You are gorgeous! keep those pix cumming :) thank you!,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-05167,Ü still got lessons?  Ü in sch?,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01659,RGENT! This is the 2nd attempt to contact U!U have WON £1250 CALL 09071512433 b4 050703 T&CsBCM4235WC1N3XX. callcost 150ppm mobilesvary. max£7. 50,scam,other_spam,sms,en,uci_sms_spam
+UCI-04360,Ü only send me the contents page...,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03482,Wherre's my boytoy ? :-(,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00507,"Maybe westshore or hyde park village, the place near my house?",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02698,Can you use foreign stamps for whatever you send them off for? ,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00189,Have you got Xmas radio times. If not i will get it now,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01811,"Now, whats your house # again ? And do you have any beer there ?",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-05001,Well its not like you actually called someone a punto. That woulda been worse.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04637,K k pa Had your lunch aha.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02064,"URGENT! Your mobile No *********** WON a £2,000 Bonus Caller Prize on 02/06/03! This is the 2nd attempt to reach YOU! Call 09066362220 ASAP! BOX97N7QP, 150ppm",scam,other_spam,sms,en,uci_sms_spam
+UCI-02422,Err... Cud do. I'm going to  at 8pm. I haven't got a way to contact him until then.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03820,"sorry brah, just finished the last of my exams, what up",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01020,Don know..wait i will check it.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01865,You call him now ok i said call him,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02738,Hi Chachi tried calling u now unable to reach u .. Pl give me a missed cal once u c tiz msg  Kanagu,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00948,Hey i booked the kb on sat already... what other lessons are we going for ah? Keep your sat night free we need to meet and confirm our lodging ,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02021,Anything lor but toa payoh got place 2 walk meh...,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01280,Waiting 4 my tv show 2 start lor... U leh still busy doing ur report?,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02239,Think you sent the text to the home phone. That cant display texts. If you still want to send it his number is,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03839,Went to pay rent. So i had to go to the bank to authorise the payment.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-05067,I calls you later. Afternoon onwords mtnl service get problem in south mumbai. I can hear you but you cann't listen me.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01474,"Will do, you gonna be at blake's all night? I might be able to get out of here a little early",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-05452,Sac needs to carry on:),legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02159,I think you should go the honesty road. Call the bank tomorrow. Its the tough decisions that make us great people.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04034,I am taking you for italian food. How about a pretty dress with no panties? :),legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03722,Blank is Blank. But wat is blank? Lol,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00810,Ugh I don't wanna get out of bed. It's so warm.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04807,Call me when u finish then i come n pick u.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00494,What class of  &lt;#&gt;  reunion?,legitimate,legitimate,sms,en,uci_sms_spam
+SYN-DEL-016,FedEx: we need to verify your identity before delivery. Upload a photo of your ID: https://fedex-id-check.net,scam,delivery_phishing,sms,en,synthetic
+UCI-01334,"Oh... Icic... K lor, den meet other day...",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04896,Want the latest Video handset? 750 anytime any network mins? Half price line rental? Reply or call 08000930705 for delivery tomorrow,scam,other_spam,sms,en,uci_sms_spam
+UCI-00092,Smile in Pleasure Smile in Pain Smile when trouble pours like Rain Smile when sum1 Hurts U Smile becoz SOMEONE still Loves to see u Smiling!!,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01719,"As in missionary hook up, doggy hook up, standing...|",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00130,K..k:)how much does it cost?,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02202,"A boy was late 2 home. His father: ""POWER OF FRNDSHIP""",legitimate,legitimate,sms,en,uci_sms_spam
+SYN-JOB-002,"Hello, your CV was recommended to us. The job is simple: like and rate hotels on Google Maps, 5 EUR per task. Add our mentor on Telegram to start: @mentor_anna_lt",scam,job_task_scam,whatsapp,en,synthetic
+UCI-00002,Free entry in 2 a wkly comp to win FA Cup final tkts 21st May 2005. Text FA to 87121 to receive entry question(std txt rate)T&C's apply 08452810075over18's,scam,other_spam,sms,en,uci_sms_spam
+UCI-00942,Theyre doing it to lots of places. Only hospitals and medical places are safe.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04739,I bought the test yesterday. Its something that lets you know the exact day u ovulate.when will get 2u in about 2 to 3wks. But pls pls dont fret. I know u r worried. Pls relax. Also is there anything in ur past history u need to tell me?,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02211,Just wanted to say holy shit you guys weren't kidding about this bud,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-05263,I absolutely LOVE South Park! I only recently started watching the office.,legitimate,legitimate,sms,en,uci_sms_spam
+SYN-LEG-067,"Hi, I sold you the bike on Facebook Marketplace yesterday. Did you get the lock key? I forgot to give it to you.",legitimate,legitimate,messenger,en,synthetic
+UCI-01448,Don‘t give a flying monkeys wot they think and I certainly don‘t mind. Any friend of mine and all that!,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03141,sexy sexy cum and text me im wet and warm and ready for some porn! u up for some fun? THIS MSG IS FREE RECD MSGS 150P INC VAT 2 CANCEL TEXT STOP,scam,other_spam,sms,en,uci_sms_spam
+UCI-03018,One of the joys in lifeis waking up each daywith thoughts that somewhereSomeone cares enough tosend a warm morning greeting.. -,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04798,Santa calling! Would your little ones like a call from Santa Xmas Eve? Call 09077818151 to book you time. Calls1.50ppm last 3mins 30s T&C www.santacalling.com,scam,other_spam,sms,en,uci_sms_spam
+UCI-02045,I can send you a pic if you like :),legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00536,"Good afternoon, my love! How goes that day ? I hope maybe you got some leads on a job. I think of you, boytoy and send you a passionate kiss from across the sea",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-05467,Shall I bring us a bottle of wine to keep us amused? Only joking! I‘ll bring one anyway,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03377,"Good afternon, my love. How are today? I hope your good and maybe have some interviews. I wake and miss you babe. A passionate kiss from across the sea",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03251,"Babe, I need your advice",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01496,Hey gals.. Anyone of u going down to e driving centre tmr?,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00383,Hey leave it. not a big deal:-) take care.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01792,U havent lost me ill always b here 4u.i didnt intend 2 hurt u but I never knew how u felt about me when Iwas+marine&thats what itried2tell urmom.i careabout u,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00063,"Sorry my roommates took forever, it ok if I come by now?",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04142,Beautiful truth : Expression of the face could Be seen by everyone... But the depression of heart Could be understood only By the Loved ones.. Gud Ni8;-),legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00296,T-Mobile customer you may now claim your FREE CAMERA PHONE upgrade & a pay & go sim card for your loyalty. Call on 0845 021 3680.Offer ends 28thFeb.T&C's apply,scam,other_spam,sms,en,uci_sms_spam
+UCI-05185,"Fuuuuck I need to stop sleepin, sup",legitimate,legitimate,sms,en,uci_sms_spam
+SYN-INV-049,Paskutinė galimybė: LitCoin išankstinis pardavimas baigiasi šiąnakt. Pirkite kortele ir gaukite 40% premiją.,scam,investment_scam,sms,lt,synthetic
+UCI-00978,Dont hesitate. You know this is the second time she has had weakness like that. So keep i notebook of what she eat and did the day before or if anything changed the day before so that we can be sure its nothing,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03116,I wait 4 ü inside da car park...,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04246,Is toshiba portege m100 gd?,legitimate,legitimate,sms,en,uci_sms_spam
+SYN-AUT-058,"Сотрудник банка участвует в мошенничестве. Не обращайтесь в отделение, ждите звонка следователя.",scam,authority_impersonation,whatsapp,ru,synthetic
+UCI-04286,I pocked you up there before,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02033,"Yes, i'm small kid.. And boost is the secret of my energy..",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00317,"Hmmm... Guess we can go 4 kb n power yoga... Haha, dunno we can tahan power yoga anot... Thk got lo oso, forgot liao...",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02919,Thanks chikku..:-) gud nyt:-*,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02640,Why she wants to talk to me,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04387,", im .. On the snowboarding trip. I was wondering if your planning to get everyone together befor we go..a meet and greet kind of affair? Cheers, ",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03466,"Haha figures, well I found the piece and priscilla's bowl",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01650,ITS A LAPTOP TAKE IT WITH YOU.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03951,I got to video tape pple type in message lor. U so free wan 2 help me? Hee... Cos i noe u wan 2 watch infernal affairs so ask u along. Asking shuhui oso.,legitimate,legitimate,sms,en,uci_sms_spam
+SYN2-023,VDU: Jusu VDU paskyros slaptazodis baigs galioti siandien. Prisijunkite ir pakeiskite: https://vdu-lt.login-update.top,scam,account_phishing,email,lt,synthetic
+SYN-MUL-012,"We are a charity collecting donations. Since we can't open an account in Lithuania, please receive donations to your account and transfer to us. You will get 10%.",scam,money_mule,email,en,synthetic
+UCI-01793,"WIN: We have a winner! Mr. T. Foley won an iPod! More exciting prizes soon, so keep an eye on ur mobile or visit www.win-82050.co.uk",scam,other_spam,sms,en,uci_sms_spam
+UCI-04906,Warner Village 83118 C Colin Farrell in SWAT this wkend @Warner Village & get 1 free med. Popcorn!Just show msg+ticket@kiosk.Valid 4-7/12. C t&c @kiosk. Reply SONY 4 mre film offers,scam,other_spam,sms,en,uci_sms_spam
+UCI-03049,Die... Now i have e toot fringe again...,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00584,my ex-wife was not able to have kids. Do you want kids one day?,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03161,How much did ur hdd casing cost.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02633,I WILL CAL YOU SIR. In meeting,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02921,"Thanx 4 the time weve spent 2geva, its bin mint! Ur my Baby and all I want is u!xxxx",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04053,"Ya ok, then had dinner?",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03254,K:)k..its good:)when are you going?,legitimate,legitimate,sms,en,uci_sms_spam
+SYN-REN-026,"I'm the landlord's son, my father is in hospital. He asked me to collect deposits from new tenants. Please transfer to my personal account.",scam,rental_fraud,whatsapp,en,synthetic
+UCI-01730,Lol yeah at this point I guess not,legitimate,legitimate,sms,en,uci_sms_spam
+SYN-LEG-118,"Здравствуйте, это хозяйка квартиры. Завтра придёт сантехник с 10 до 12, будьте, пожалуйста, дома.",legitimate,legitimate,whatsapp,ru,synthetic
+UCI-01229,FREE entry into our £250 weekly comp just send the word ENTER to 84128 NOW. 18 T&C www.textcomp.com cust care 08712405020.,scam,other_spam,sms,en,uci_sms_spam
+UCI-03644,"Sorry, left phone upstairs. OK, might be hectic but would be all my birds with one fell swoop. It's a date.",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01914,You want to go? ,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02059,Ugh fuck it I'm resubbing to eve,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02289,Dont you have message offer,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04254,Juz now havent woke up so a bit blur blur... Can? Dad went out liao... I cant cum now oso...,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-05097,K.k.this month kotees birthday know?,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01595,Never blame a day in ur life. Good days give u happiness. Bad days give u experience. Both are essential in life! All are Gods blessings! good morning.:,legitimate,legitimate,sms,en,uci_sms_spam
+SYN-REN-039,"Hey, the flat is available for you. I'll need a copy of your passport, residence permit and student ID to prepare the contract. Please send them here.",scam,rental_fraud,whatsapp,en,synthetic
+UCI-02285,"Velly good, yes please!",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04822,Im good! I have been thinking about you...,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00467,They don't put that stuff on the roads to keep it from getting slippery over there?,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04656,Our Prasanth ettans mother passed away last night. Just pray for her and family.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04920,Re your call; You didn't see my facebook huh?,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02030,Thanx but my birthday is over already.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01565,Tmrw. Im finishing 9 doors,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02006,Can't take any major roles in community outreach. You rock mel,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01008,I don't quite know what to do. I still can't get hold of anyone. I cud pick you up bout 7.30pm and we can see if they're in the pub?,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-05451,"Latest News! Police station toilet stolen, cops have nothing to go on!",scam,other_spam,sms,en,uci_sms_spam
+UCI-05065,I dunno lei... Like dun haf...,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00094,Havent planning to buy later. I check already lido only got 530 show in e afternoon. U finish work already?,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01326,Yeah jay's sort of a fucking retard,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03599,"Aight, we'll head out in a few",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00822,On the road so cant txt,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-05099,Sorry about that this is my mates phone and i didnt write it love Kate,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01821,I'll probably be by tomorrow (or even later tonight if something's going on),legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03331,Send me yetty's number pls.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-05403,Babes I think I got ur brolly I left it in English wil bring it in 2mrw 4 u luv Franxx,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04804,How do you plan to manage that,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02670,we tried to contact you re your response to our offer of a new nokia fone and camcorder hit reply or call 08000930705 for delivery,scam,other_spam,sms,en,uci_sms_spam
+UCI-03898,No. Thank you. You've been wonderful,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04459,Die... I accidentally deleted e msg i suppose 2 put in e sim archive. Haiz... I so sad...,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04082,Hurry home. Soup is DONE!,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00934,What time you think you'll have it? Need to know when I should be near campus,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02337,"""Aww you must be nearly dead!Well Jez isComing over toDo some workAnd that whillTake forever!""",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02431,How was txting and driving,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01210,His bday real is in april .,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-05130,Wot about on wed nite I am 3 then but only til 9!,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04727,Jason says it's cool if we pick some up from his place in like an hour,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04298,thesmszone.com lets you send free anonymous and masked messages..im sending this message from there..do you see the potential for abuse???,scam,other_spam,sms,en,uci_sms_spam
+SYN2-027,Bolt: your account is restricted after a failed payment. Update your card to keep riding: https://bolt-account-help.top,scam,account_phishing,sms,en,synthetic
+UCI-02567,You in your room? I need a few,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02173,Yavnt tried yet and never played original either,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03247,"Funny fact Nobody teaches volcanoes 2 erupt, tsunamis 2 arise, hurricanes 2 sway aroundn no 1 teaches hw 2 choose a wife Natural disasters just happens",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00557,Having lunch:)you are not in online?why?,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04016,You will be receiving this week's Triple Echo ringtone shortly. Enjoy it!,scam,other_spam,sms,en,uci_sms_spam
+UCI-03381,Just finished. Missing you plenty,legitimate,legitimate,sms,en,uci_sms_spam
+SYN-REN-020,I am a missionary working in Africa and I want my apartment to be used by a good student. Rent is only 150 EUR. Please pay the first 3 months to start.,scam,rental_fraud,email,en,synthetic
+UCI-01962,LOL that would be awesome payback.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03114,"Wat time liao, where still got.",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01362,Shuhui say change 2 suntec steamboat? U noe where? Where r u now?,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00325,No problem. How are you doing?,legitimate,legitimate,sms,en,uci_sms_spam
+SYN2-050,Uzsakymas nr. 04-2026-11209 patvirtintas. Keleivio kortele galite atsiimti pasirinktame aptarnavimo centre.,legitimate,legitimate,sms,lt,synthetic
+UCI-04118,"Sure thing big man. i have hockey elections at 6, shouldn‘t go on longer than an hour though",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02034,IM GONNA MISS U SO MUCH,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01258,Am also doing in cbe only. But have to pay.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04762,It's é only $140 ard...É rest all ard $180 at least...Which is é price 4 é 2 bedrm ($900),legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02218,* Will have two more cartons off u and is very pleased with shelves,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02315,Also that chat was awesome but don't make it regular unless you can see her in person,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00801,"Last Chance! Claim ur £150 worth of discount vouchers today! Text SHOP to 85023 now! SavaMob, offers mobile! T Cs SavaMob POBOX84, M263UZ. £3.00 Sub. 16",scam,other_spam,sms,en,uci_sms_spam
+SYN-INV-042,"Sveikiname! Jūsų 250 EUR investicija išaugo iki 3 140 EUR. Norėdami išsiimti, sumokėkite 15% pelno mokestį.",scam,investment_scam,email,lt,synthetic
+UCI-04018,Eek that's a lot of time especially since American Pie is like 8 minutes long. I can't stop singing it.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04051,Ok ok take care. I can understand.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03840,"Erm … ill pick you up at about 6.45pm. That'll give enough time to get there, park and that.",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00943,How about getting in touch with folks waiting for company? Just txt back your NAME and AGE to opt in! Enjoy the community (150p/SMS),scam,other_spam,sms,en,uci_sms_spam
+UCI-04995,My drive can only be read. I need to write,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03902,That depends. How would you like to be treated? :),legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01154,1000's of girls many local 2 u who r virgins 2 this & r ready 2 4fil ur every sexual need. Can u 4fil theirs? text CUTE to 69911(£1.50p. m),scam,other_spam,sms,en,uci_sms_spam
+UCI-03185,Good morning pookie pie! Lol hope I didn't wake u up,legitimate,legitimate,sms,en,uci_sms_spam
+SYN-REN-002,"Cozy studio near VDU, fully furnished, 220 EUR incl. utilities. Many students are interested, so the first one to pay the deposit gets it. Message me on WhatsApp <PHONE>.",scam,rental_fraud,facebook_post,en,synthetic
+UCI-01774,"I'm not coming over, do whatever you want",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00401,"FREE RINGTONE text FIRST to 87131 for a poly or text GET to 87131 for a true tone! Help? 0845 2814032 16 after 1st free, tones are 3x£150pw to e£nd txt stop",scam,other_spam,sms,en,uci_sms_spam
+UCI-03503,I will come to ur home now,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01069,Someone U know has asked our dating service 2 contact you! Cant Guess who? CALL 09058091854 NOW all will be revealed. PO BOX385 M6 6WU,scam,other_spam,sms,en,uci_sms_spam
+UCI-04734,Good Morning my Dear Shijutta........... Have a great &amp; successful day.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03323,Ok darlin i supose it was ok i just worry too much.i have to do some film stuff my mate and then have to babysit again! But you can call me there.xx,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-05147,Aiyar u so poor thing... I give u my support k... Jia you! I'll think of u...,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01683,HI BABE U R MOST LIKELY TO BE IN BED BUT IM SO SORRY ABOUT TONIGHT! I REALLY WANNA SEE U TOMORROW SO CALL ME AT 9. LOVE ME XXX,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04937,K..k.:)congratulation ..,legitimate,legitimate,sms,en,uci_sms_spam
+SYN2-062,Nepraleisk progos: nemokami anglu kalbos kursai studentams VDU kalbu centre. Registracija iki 11.30 vdu.lt,legitimate,legitimate,sms,lt,synthetic
+UCI-01786,I dun believe u. I thk u told him.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02837,Nice.nice.how is it working?,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02514,U have won a nokia 6230 plus a free digital camera. This is what u get when u win our FREE auction. To take part send NOKIA to 83383 now. POBOX114/14TCR/W1 16,scam,other_spam,sms,en,uci_sms_spam
+UCI-03972,Free video camera phones with Half Price line rental for 12 mths and 500 cross ntwk mins 100 txts. Call MobileUpd8 08001950382 or Call2OptOut/674&,scam,other_spam,sms,en,uci_sms_spam
+UCI-02065,Pass dis to all ur contacts n see wat u get! Red;i'm in luv wid u. Blue;u put a smile on my face. Purple;u r realy hot. Pink;u r so swt. Orange;i thnk i lyk u. Green;i realy wana go out wid u. Yelow;i wnt u bck. Black;i'm jealous of u. Brown;i miss you Nw plz giv me one color,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-05299,My darling sister. How are you doing. When's school resuming. Is there a minimum wait period before you reapply? Do take care,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01715,Yeah I don't see why not,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03919,No need to ke qi... Ü too bored izzit y suddenly thk of this...,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01340,Every monday..nxt week vl be completing..,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02581,U are subscribed to the best Mobile Content Service in the UK for £3 per ten days until you send STOP to 83435. Helpline 08706091795.,scam,other_spam,sms,en,uci_sms_spam
+UCI-02985,"He said that he had a right giggle when he saw u again! You would possibly be the first person2die from NVQ, but think how much you could for! ",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00115,"Wa, ur openin sentence very formal... Anyway, i'm fine too, juz tt i'm eatin too much n puttin on weight...Haha... So anythin special happened?",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-05415,Nite nite pocay wocay luv u more than n e thing 4eva I promise ring u 2morrowxxxx,legitimate,legitimate,sms,en,uci_sms_spam
+SYN-JOB-049,"Bolt Food ieško kurjerių! Registracija per partnerį, premija 300 EUR. Registracijos mokestis 59 EUR.",scam,job_task_scam,sms,lt,synthetic
+UCI-02502,No da..today also i forgot..,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04623,They finally came to fix the ceiling.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02690,"Ya ok, vikky vl c witin  &lt;#&gt; mins and il reply u..",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02048,No de. But call me after some time. Ill tell you k,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00270,Ringtone Club: Get the UK singles chart on your mobile each week and choose any top quality ringtone! This message is free of charge.,scam,other_spam,sms,en,uci_sms_spam
+UCI-02063,Is there any training tomorrow?,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01215,I'll text now! All creepy like so he won't think that we forgot,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01332,Good Morning plz call me sir,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01238,Is ur paper in e morn or aft tmr?,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00805,K I'll be there before 4.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03617,"Can you please ask macho what his price range is, does he want something new or used plus it he only interfued in the blackberry bold  &lt;#&gt;  or any bb",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02419,"Madam,regret disturbance.might receive a reference check from DLF Premarica.kindly be informed.Rgds,Rakhesh,Kerala.",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02053,"Call 09094100151 to use ur mins! Calls cast 10p/min (mob vary). Service provided by AOM, just GBP5/month. AOM Box61,M60 1ER until u stop. Ages 18+ only!",scam,other_spam,sms,en,uci_sms_spam
+UCI-04183,"Urgent! Please call 0906346330. Your ABTA complimentary 4* Spanish Holiday or £10,000 cash await collection SAE T&Cs BOX 47 PO19 2EZ 150ppm 18+",scam,other_spam,sms,en,uci_sms_spam
+SYN-REN-010,"Hello! The apartment on Laisvės alėja is yours. Send the deposit by Western Union to my name, then you can collect the keys from my cousin.",scam,rental_fraud,whatsapp,en,synthetic
+UCI-02997,They released vday shirts and when u put it on it makes your bottom half naked instead of those white underwear.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04958,I'm vivek:)i got call from your number.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01847,Its on in engalnd! But telly has decided it won't let me watch it and mia and elliot were kissing! Damn it!,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02878,twenty past five he said will this train have been to durham already or not coz i am in a reserved seat,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01846,Hi. || Do u want | to join me with sts later? || Meeting them at five. || Call u after class.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03947,How u doin baby girl ?? hope u are okay every time I call ure phone is off! I miss u get in touch,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03703,Hey loverboy! I love you !! I had to tell ... I look at your picture and ache to feel you between my legs ... Fuck I want you ... I need you ... I crave you .,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04640,Of course. I guess god's just got me on hold right now.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03669,Thanks for loving me so. You rock,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-05149,Get your garden ready for summer with a FREE selection of summer bulbs and seeds worth £33:50 only with The Scotsman this Saturday. To stop go2 notxt.co.uk,scam,other_spam,sms,en,uci_sms_spam
+UCI-00065,"As a valued customer, I am pleased to advise you that following recent review of your Mob No. you are awarded with a £1500 Bonus Prize, call 09066364589",scam,other_spam,sms,en,uci_sms_spam
+SYN2-052,"VDU: primename, kad studiju imoka uz pavasario semestra turi buti sumoketa iki vasario 15 d. Informacija VDU studentu portale.",legitimate,legitimate,email,lt,synthetic
+UCI-05241,"Jay wants to work out first, how's 4 sound?",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-05504,Apo all other are mokka players only,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03132,"LookAtMe!: Thanks for your purchase of a video clip from LookAtMe!, you've been charged 35p. Think you can do better? Why not send a video in a MMSto 32323.",scam,other_spam,sms,en,uci_sms_spam
+UCI-01112,"Awesome, think we can get an 8th at usf some time tonight?",legitimate,legitimate,sms,en,uci_sms_spam
+SYN-DEL-047,LP Express: antras nesėkmingas pristatymo bandymas. Paskutinė galimybė atsiimti siuntą: https://lpexpres.com/sekimas,scam,delivery_phishing,sms,lt,synthetic
+SYN-REN-032,"Hello, I'm sorry I can't show the flat today, there is a tenant inside. But if you pay the deposit now, I promise it's yours from next week.",scam,rental_fraud,messenger,en,synthetic
+UCI-02189,FREE camera phones with linerental from 4.49/month with 750 cross ntwk mins. 1/2 price txt bundle deals also avble. Call 08001950382 or call2optout/J MF,scam,other_spam,sms,en,uci_sms_spam
+UCI-03403,"'An Amazing Quote'' - ""Sometimes in life its difficult to decide whats wrong!! a lie that brings a smile or the truth that brings a tear....""",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00210,Both :) i shoot big loads so get ready!,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01745,Someone has conacted our dating service and entered your phone because they fancy you!To find out who it is call from landline 09111030116. PoBox12n146tf15,scam,other_spam,sms,en,uci_sms_spam
+UCI-05020,Great! How is the office today?,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03578,Yeah confirmed for you staying at  that weekend,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02025,U having lunch alone? I now so bored...,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03235,Yup ü not comin :-(,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01391,"I wonder how you got online, my love ? Had you gone to the net cafe ? Did you get your phone recharged ? Were you on a friends net ? I think of you, boytoy",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04001,"This is the 2nd time we have tried to contact u. U have won the £400 prize. 2 claim is easy, just call 087104711148 NOW! Only 10p per minute. BT-national-rate",scam,other_spam,sms,en,uci_sms_spam
+UCI-05176,Water logging in desert. Geoenvironmental implications.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04405,"Sorry, I'll call later  &lt;#&gt; mins",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00437,"Ask g or iouri, I've told the story like ten times already",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02274,Cold. Dont be sad dear,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04060,Moby Pub Quiz.Win a £100 High Street prize if u know who the new Duchess of Cornwall will be? Txt her first name to 82277.unsub STOP £1.50 008704050406 SP,scam,other_spam,sms,en,uci_sms_spam
+UCI-05551,"You know, wot people wear. T shirts, jumpers, hat, belt, is all we know. We r at Cribbs",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04100,If u dun drive then how i go 2 sch.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03413,No she didnt. I will search online and let you know.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00096,Watching telugu movie..wat abt u?,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00709,"To review and KEEP the fantastic Nokia N-Gage game deck with Club Nokia, go 2 www.cnupdates.com/newsletter. unsubscribe from alerts reply with the word OUT",scam,other_spam,sms,en,uci_sms_spam
+UCI-03158,Havent shopping now lor i juz arrive only,legitimate,legitimate,sms,en,uci_sms_spam
+SYN-LEG-017,SEB: Smart-ID verification code 4821. Check that this code matches the one in your Smart-ID app before entering PIN.,legitimate,legitimate,sms,en,synthetic
+SYN-INV-055,"Рынок быстро меняется. Срочно пополните счёт на 1000 EUR, иначе позиция будет закрыта.",scam,investment_scam,call_transcript,ru,synthetic
+UCI-01180,To day class is there are no class.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00909,WHITE FUDGE OREOS ARE IN STORES,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03396,Then i buy.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00513,Lol ok your forgiven :),legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03069,Boy you best get yo ass out here quick,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04301,"Erm... Woodland avenue somewhere. Do you get the parish magazine, his telephone number will be in there.",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03930,Yes. Nigh you cant aha.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01723,Thought praps you meant another one. Goodo! I'll look tomorrow ,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00884,Dude we should go sup again,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03888,Cab is available.they pick up and drop at door steps.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01596,Pls confirm the time to collect the cheque.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04430,Hey they r not watching movie tonight so i'll prob b home early...,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01085,For me the love should start with attraction.i should feel that I need her every time around me.she should be the first thing which comes in my thoughts.I would start the day and end it with her.she should be there every time I dream.love will be then when my every breath has her name.my life should happen around her.my life will be named to her.I would cry for her.will give all my happiness and take all her sorrows.I will be ready to fight with anyone for her.I will be in love when I will be doing the craziest things for her.love will be when I don't have to proove anyone that my girl is the most beautiful lady on the whole planet.I will always be singing praises for her.love will be when I start up making chicken curry and end up makiing sambar.life will be the most beautiful then.will get every morning and thank god for the day because she is with me.I would like to say a lot..will tell later..,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03663,"What are you doing in langport? Sorry, but I'll probably be in bed by 9pm. It sucks being ill at xmas! When do you and go2sri lanka? ",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00140,Got c... I lazy to type... I forgot ü in lect... I saw a pouch but like not v nice...,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01478,Why you keeping me away like this,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04457,"If you want to mapquest it or something look up ""usf dogwood drive"", that's the tiny street where the parking lot is",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00784,You have an important customer service announcement from PREMIER. Call FREEPHONE 0800 542 0578 now!,scam,other_spam,sms,en,uci_sms_spam
+UCI-02332,At home by the way,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01295,Aiyah u did ok already lar. E nydc at wheellock?,legitimate,legitimate,sms,en,uci_sms_spam
+SYN-DEL-021,Your parcel has arrived at the Vilnius sorting center. Customs requires 2.99 EUR. Payment link valid 12h: https://lt-parcel-customs.info,scam,delivery_phishing,sms,en,synthetic
+UCI-00730,Dunno y u ask me.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01809,Aiyo a bit pai seh ü noe... Scared he dun rem who i am then die... Hee... But he become better lookin oredi leh...,legitimate,legitimate,sms,en,uci_sms_spam
+SYN-DEL-018,"Hi! Courier here. I'm near your building with a parcel for you, but there is 2 EUR to pay. Send it via this link and I will leave it at the door: https://pay-courier.lt-delivery.com",scam,delivery_phishing,whatsapp,en,synthetic
+UCI-03023,How dare you change my ring,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03275,Thanx a lot...,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00022,So ü pay first lar... Then when is da stock comin...,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02948,Leave it. U will always be ignorant.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03541,"I'll get there at 3, unless you guys want me to come some time sooner",legitimate,legitimate,sms,en,uci_sms_spam
+SYN-INV-039,"Investment opportunity for international students: buy shares of our startup for 150 EUR, profit share every month.",scam,investment_scam,messenger,en,synthetic
+UCI-02734,Do ü noe if ben is going?,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04278,I'm glad. You are following your dreams.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00450,10 min later k...,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01464,Ok good then i later come find ü... C lucky i told ü to go earlier... Later pple take finish ü no more again...,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03924,Okay lor... Will they still let us go a not ah? Coz they will not know until later. We drop our cards into the box right?,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01296,TELL HER I SAID EAT SHIT.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00802,Appt is at &lt;TIME&gt; am. Not my fault u don't listen. I told u twice,legitimate,legitimate,sms,en,uci_sms_spam
+SYN2-007,Policijos departamentas: gautas pranesimas apie Jusu automobilio pazeidima. Fotonuotrauka ir bauda: https://policija-foto.top,scam,authority_impersonation,sms,lt,synthetic
+UCI-05074,Gud ni8 dear..slp well..take care..swt dreams..Muah..,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03813,Yep then is fine 7.30 or 8.30 for ice age.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-05212,Dai i downloaded but there is only exe file which i can only run that exe after installing.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01688,Free Top ringtone -sub to weekly ringtone-get 1st week free-send SUBPOLY to 81618-?3 per week-stop sms-08718727870,scam,other_spam,sms,en,uci_sms_spam
+SYN-REN-009,"Dormitory places are full, but I have private rooms near KTU and VDU for international students. 170 EUR per month. Booking fee 150 EUR, non-refundable. Pay via PayPal Friends and Family.",scam,rental_fraud,facebook_post,en,synthetic
+UCI-02643,"They can try! They can get lost, in fact. Tee hee",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03480,Be sure to check your yahoo email. We sent photos yesterday,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01021,"Good afternoon on this glorious anniversary day, my sweet J !! I hope this finds you happy and content, my Prey. I think of you and send a teasing kiss from across the sea coaxing images of fond souveniers ... You Cougar-Pen",legitimate,legitimate,sms,en,uci_sms_spam
+SYN-LEG-005,Venipak: kurjeris atvyks šiandien 10:00-14:00. Siuntos Nr. V0047712. Klausimai: venipak.lt,legitimate,legitimate,sms,lt,synthetic
+UCI-02861,I want to be there so i can kiss you and feel you next to me,legitimate,legitimate,sms,en,uci_sms_spam
+SYN-LEG-120,Kaunas Clinics: your test results are ready. Log in to the patient portal to see them.,legitimate,legitimate,sms,en,synthetic
+UCI-04692,Surly ill give it to you:-) while coming to review.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04986,Dont let studying stress you out. L8r.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-05556,Well keep in mind I've only got enough gas for one more round trip barring a sudden influx of cash,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02553,"Oh fine, I'll be by tonight",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04954,I lost 4 pounds since my doc visit last week woot woot! Now I'm gonna celebrate by stuffing my face!,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00656,Tell them the drug dealer's getting impatient,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02288,Alex knows a guy who sells mids but he's down in south tampa and I don't think I could set it up before like 8,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03028,You still at the game?,legitimate,legitimate,sms,en,uci_sms_spam
+SYN-LEG-010,Omniva: Jūsų siunta įdėta į paštomatą Vilnius Panorama. PIN kodas 908112. Galioja iki 22.11.,legitimate,legitimate,sms,lt,synthetic
+UCI-00465,Ok i am on the way to railway,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03444,Your board is working fine. The issue of overheating is also reslove. But still software inst is pending. I will come around 8'o clock.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01898,"Aight, sounds good. When do you want me to come down?",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03843,"chile, please! It's only a  &lt;DECIMAL&gt;  hour drive for me. I come down all the time and will be subletting feb-april for audition season.",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01717,"Sorry about earlier. Putting out fires.Are you around to talk after 9? Or do you actually have a life, lol!",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02221,But really quite funny lor wat... Then u shd haf run shorter distance wat...,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01292,"Hey babe! I saw you came online for a second and then you disappeared, what happened ?",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01681,Okay... We wait ah,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03372,Tomorrow i am not going to theatre. . . So i can come wherever u call me. . . Tell me where and when to come tomorrow,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03220,Me too baby! I promise to treat you well! I bet you will take good care of me...,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04308,I guess it is useless calling u 4 something important.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04706,Hey anyway i have to :-),legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02478,"I'm done. I'm sorry. I hope your next space gives you everything you want. Remember all the furniture is yours. If i'm not around when you move it, just lock all the locks and leave the key with jenne.",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00005,"FreeMsg Hey there darling it's been 3 week's now and no word back! I'd like some fun you up for it still? Tb ok! XxX std chgs to send, £1.50 to rcv",scam,other_spam,sms,en,uci_sms_spam
+UCI-00686,Have you finished work yet? :),legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03162,Mystery solved! Just opened my email and he's sent me another batch! Isn't he a sweetie,legitimate,legitimate,sms,en,uci_sms_spam
+SYN-DEL-026,DHL: final notice. Your package with tracking code will be returned to China today. Pay redelivery fee: https://dhl-redeliver.top,scam,delivery_phishing,sms,en,synthetic
+UCI-04107,K then 2marrow are you coming to class.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03859,R u still working now?,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01128,"Height of ""Oh shit....!!"" situation: A guy throws a luv letter on a gal but falls on her brothers head whos a gay,.;-):-D",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00687,"Every King Was Once A Crying Baby And Every Great Building Was Once A Map.. Not Imprtant Where U r TODAY, BUT Where U Wil Reach TOMORW. Gud ni8",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04455,I'm home. Ard wat time will u reach?,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04828,Yup but it's not giving me problems now so mayb i'll jus leave it...,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04909,"I'm in solihull, | do you want anything?",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04785,Indeed and by the way it was either or - not both !,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02433,Really dun bluff me leh... U sleep early too. Nite...,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-05115,U definitely need a module from e humanities dis sem izzit? U wan 2 take other modules 1st?,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02928,Ok... U enjoy ur shows...,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00224,U say leh... Of course nothing happen lar. Not say v romantic jus a bit only lor. I thk e nite scenery not so nice leh.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00908,I.ll give her once i have it. Plus she said grinule greet you whenever we speak,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02981,What u mean u almost done? Done wif sleeping? But i tot u going to take a nap.. Yup i send her liao so i'm picking her up at ard 4 smth lor..,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04922,"Its so common hearin How r u? Wat r u doing? How was ur day? So let me ask u something different. Did u smile today? If not, do it now.... Gud evng.",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02933,Only 2% students solved this CAT question in 'xam... 5+3+2= &lt;#&gt;  9+2+4= &lt;#&gt;  8+6+3= &lt;#&gt;  then 7+2+5=????? Tell me the answer if u r brilliant...1thing.i got d answr.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04919,Sitting in mu waiting for everyone to get out of my suite so I can take a shower,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02321,This pain couldn't have come at a worse time.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-05536,Ok which your another number,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00940,Better. Made up for Friday and stuffed myself like a pig yesterday. Now I feel bleh. But at least its not writhing pain kind of bleh.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02448,Tmr then ü brin lar... Aiya later i come n c lar... Mayb ü neva set properly ü got da help sheet wif ü...,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00936,Then dun wear jeans lor...,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03415,No pic. Please re-send.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03198,So its to be poking man everyday that they teach you in canada abi! How are you. Just saying hi.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03322,Yo im right by yo work,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02988,"I'm there and I can see you, but you can't see me ? Maybe you should reboot ym ? I seen the buzz",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02788,"Forgot it takes me 3 years to shower, sorry. Where you at/your phone dead yet?",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00451,hanks lotsly!,legitimate,legitimate,sms,en,uci_sms_spam
+SYN-LEG-117,"VDU: напоминаем, что оплата за обучение принимается только на счёт университета, указанный в договоре.",legitimate,legitimate,email,ru,synthetic
+UCI-03283,Hey you around? I've got enough for a half + the ten I owe you,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04921,"G says you never answer your texts, confirm/deny",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04096,I ain't answerin no phone at what is actually a pretty reasonable hour but I'm sleepy,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01042,I'm in class. Will holla later,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00558,I know that my friend already told that.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00566,"Ill call u 2mrw at ninish, with my address that icky American freek wont stop callin me 2 bad Jen k eh?",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03662,Well then you have a great weekend!,legitimate,legitimate,sms,en,uci_sms_spam
+SYN-AUT-021,Migration Department Lithuania: final reminder. Your fingerprints must be re-registered online. Use this link and log in with your bank: https://migris-biometrics.lt-gov.info,scam,authority_impersonation,sms,en,synthetic
+UCI-05157,MY NEW YEARS EVE WAS OK. I WENT TO A PARTY WITH MY BOYFRIEND. WHO IS THIS SI THEN HEY,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02702,"Hiya, sorry didn't hav signal. I haven't seen or heard from and neither has, which is unusual in itself! I'll put on the case and get him to sort it out! Hugs and snogs.",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04095,how are you? I miss you!,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03217,URGENT! We are trying to contact U. Todays draw shows that you have won a £2000 prize GUARANTEED. Call 09066358361 from land line. Claim Y87. Valid 12hrs only,scam,other_spam,sms,en,uci_sms_spam
+UCI-05116,Argh why the fuck is nobody in town ;_;,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02401,Hi! This is Roger from CL. How are you?,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01104,Aiyah sorry lor... I watch tv watch until i forgot 2 check my phone.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02939,Hey i've booked the pilates and yoga lesson already... Haha,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02077,"Trust me. Even if isn't there, its there.",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03892,No problem. We will be spending a lot of quality time together...,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02709,"Nah, I'm a perpetual DD",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02302,"&lt;#&gt; , that's all? Guess that's easy enough",legitimate,legitimate,sms,en,uci_sms_spam
+SYN2-056,"Telia: Jusu lapkricio saskaita 9,99 EUR. Apmoketi iki 11.20 Mano Telia arba banke.",legitimate,legitimate,sms,lt,synthetic
+UCI-00012,"URGENT! You have won a 1 week FREE membership in our £100,000 Prize Jackpot! Txt the word: CLAIM to No: 81010 T&C www.dbuk.net LCCLTD POBOX 4403LDNW1A7RW18",scam,other_spam,sms,en,uci_sms_spam
+UCI-02319,On the way to office da..,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00297,Unless it's a situation where YOU GO GURL would be more appropriate,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00261,Yup,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03388,So u workin overtime nigpun?,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03636,"It's not that you make me cry. It's just that when all our stuff happens on top of everything else, it pushes me over the edge. You don't underdtand how often i cry over my sorry, sorry life.",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02941,You have 1 new message. Please call 08712400200.,scam,other_spam,sms,en,uci_sms_spam
+UCI-01049,I walked an hour 2 c u! doesnt that show I care y wont u believe im serious?,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04862,Nokia phone is lovly..,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04206,IMPORTANT INFORMATION 4 ORANGE USER 0796XXXXXX. TODAY IS UR LUCKY DAY!2 FIND OUT WHY LOG ONTO http://www.urawinner.com THERE'S A FANTASTIC PRIZEAWAITING YOU!,scam,other_spam,sms,en,uci_sms_spam
+UCI-00888,Y dun cut too short leh. U dun like ah? She failed. She's quite sad.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01426,I'll be at mu in like  &lt;#&gt;  seconds,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02210,"Hmm well, night night ",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04575,:( but your not here....,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-05180,SMS AUCTION - A BRAND NEW Nokia 7250 is up 4 auction today! Auction is FREE 2 join & take part! Txt NOKIA to 86021 now!,scam,other_spam,sms,en,uci_sms_spam
+UCI-04422,Still at west coast... Haiz... Ü'll take forever to come back...,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-05328,What makes you most happy?,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04220,Anything lor if they all go then i go lor...,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04559,PISS IS TALKING IS SOMEONE THAT REALISE U THAT POINT THIS AT IS IT.(NOW READ IT BACKWARDS),legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04126,May b approve panalam...but it should have more posts..,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02440,Rightio. 11.48 it is then. Well arent we all up bright and early this morning.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00160,You are a winner U have been specially selected 2 receive £1000 cash or a 4* holiday (flights inc) speak to a live operator 2 claim 0871277810810,scam,other_spam,sms,en,uci_sms_spam
+UCI-01213,"Yo, the game almost over? Want to go to walmart soon",legitimate,legitimate,sms,en,uci_sms_spam
+SYN-INV-004,Guaranteed 30% return in 7 days! Join our VIP signal group and invest from 100 EUR. Limited places for students.,scam,investment_scam,telegram,en,synthetic
+UCI-01202,I know she called me,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01204,Thanks for understanding. I've been trying to tell sura that.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02655,Its sarcasm.. .nt scarcasim,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03436,"""Hi darlin i cantdo anythingtomorrow as myparents aretaking me outfor a meal. when are u free? Katexxx""",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04513,Now project pa. After that only i can come.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03303,Stop calling everyone saying I might have cancer. My throat hurts to talk. I can't be answering everyones calls. If I get one more call I'm not babysitting on Monday,legitimate,legitimate,sms,en,uci_sms_spam
+SYN-DEL-053,"DPD: доставка не удалась. Выберите новое время и оплатите 0,89 EUR: https://dpd-dostavka.com",scam,delivery_phishing,sms,ru,synthetic
+UCI-01441,"Cool breeze... Bright sun... Fresh flower... Twittering birds... All these waiting to wish u: ""GOODMORNING &amp; HAVE A NICE DAY"" :)",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00855,Stop the story. I've told him i've returned it and he's saying i should not re order it.,legitimate,legitimate,sms,en,uci_sms_spam
+SYN2-036,"Nemokami programavimo kursai su darbo garantija! Rezervacija 49 EUR, vietu skaicius ribotas: https://it-akademija.top",scam,job_task_scam,sms,lt,synthetic
+SYN-INV-051,"Здравствуйте, я ваш личный менеджер. С 250 EUR вы можете начать торговать криптовалютой с нашим ИИ-роботом.",scam,investment_scam,call_transcript,ru,synthetic
+UCI-03622,That means from february to april i'll be getting a place to stay down there so i don't have to hustle back and forth during audition season as i have since my sister moved away from harlem.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04039,Hope you are not scared!,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01512,Oops sorry. Just to check that you don't mind picking me up tomo at half eight from station. Would that be ok?,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-05322,But we havent got da topic yet rite?,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00435,You available now? I'm like right around hillsborough &amp;  &lt;#&gt; th,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-05486,", ,  and  picking them up from various points | going 2 yeovil | and they will do the motor project 4 3 hours | and then u take them home. || 12 2 5.30 max. || Very easy",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04420,How have your little darlings been so far this week? Need a coffee run tomo?Can't believe it's that time of week already …,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03212,"OH YEAH,AND HAV A GREAT TIME IN NEWQUAY-SEND ME A POSTCARD !1 LOOK AFTER ALL THE GIRLS WHILE IM GONE(U KNOW THE 1IM TALKIN BOUT!)xx",legitimate,legitimate,sms,en,uci_sms_spam
+SYN2-038,"Darbas namuose studentams, 40-120 EUR per diena. Rasykite i Telegram @darbas_lt_hr",scam,job_task_scam,sms,lt,synthetic
+SYN-MUL-048,Atidaryk Paysera sąskaitą su savo leidimu gyventi ir perduok man prisijungimą. Moku 100 EUR iškart.,scam,money_mule,whatsapp,lt,synthetic
+UCI-02693,"Urgent Urgent! We have 800 FREE flights to Europe to give away, call B4 10th Sept & take a friend 4 FREE. Call now to claim on 09050000555. BA128NNFWFLY150ppm",scam,other_spam,sms,en,uci_sms_spam
+UCI-03265,I will send them to your email. Do you mind  &lt;#&gt;  times per night?,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02314,So what do you guys do.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03422,Welcome! Please reply with your AGE and GENDER to begin. e.g 24M,scam,other_spam,sms,en,uci_sms_spam
+UCI-00980,Another month. I need chocolate weed and alcohol.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04309,Ha ha - had popped down to the loo when you hello-ed me. Hello!,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02420,SMS SERVICES For your inclusive text credits pls gotto www.comuk.net login 3qxj9 unsubscribe with STOP no extra charge help 08702840625 comuk.220cm2 9AE,scam,other_spam,sms,en,uci_sms_spam
+UCI-00490,I think i've fixed it can you send a test message?,legitimate,legitimate,sms,en,uci_sms_spam
+SYN-MUL-007,"Sell your old bank account! We buy Swedbank, SEB, Luminor, Revolut accounts. 250 EUR paid instantly. Telegram @acc_buyer",scam,money_mule,telegram,en,synthetic
+UCI-00548,"Sorry that took so long, omw now",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04343,Ha! I wouldn't say that I just didn't read anything into way u seemed. I don't like 2 be judgemental....i save that for fridays in the pub!,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03974,"Night night, see you tomorrow",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00228,Hey company elama po mudyadhu.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01102,"Yeah go on then, bored and depressed sittin waitin for phone to ring... Hope the wind drops though, scary",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03802,"It's ok, at least armand's still around",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04609,We live in the next  &lt;#&gt; mins,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-05237,Am on the uworld site. Am i buying the qbank only or am i buying it with the self assessment also?,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-00132,"Dear, will call Tmorrow.pls accomodate.",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01222,Prakesh is there know.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02295,You have 1 new message. Please call 08718738034.,scam,other_spam,sms,en,uci_sms_spam
+UCI-03977,I wish u were here. I feel so alone,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-05090,I wont do anything de.,legitimate,legitimate,sms,en,uci_sms_spam
+SYN-JOB-052,"Работа: оценивать отели в Google Maps, 5 EUR за задание. Напишите наставнику в Telegram: @mentor_baltic",scam,job_task_scam,sms,ru,synthetic
+UCI-04850,either way works for me. I am  &lt;#&gt;  years old. Hope that doesnt bother you.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01993,Free tones Hope you enjoyed your new content. text stop to 61610 to unsubscribe. help:08712400602450p Provided by tones2you.co.uk,scam,other_spam,sms,en,uci_sms_spam
+UCI-01948,The battery is for mr adewale my uncle. Aka Egbon,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02943,"Hello. No news on job, they are making me wait a fifth week! Yeah im up for some woozles and weasels... In exeter still, but be home about 3. ",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03426,True. Its easier with her here.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01047,"Do 1 thing! Change that sentence into: ""Because i want 2 concentrate in my educational career im leaving here..""",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02432,That's good. Lets thank God. Please complete the drug. Have lots of water. And have a beautiful day.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01665,Ü v ma fan...,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02346,"Hi this is yijue, can i meet u at 11 tmr?",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01862,Aiyah then i wait lor. Then u entertain me. Hee...,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-04835,I hope your pee burns tonite.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02056,"Sir, I am waiting for your mail.",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-03668,"Honey ? Sweetheart ? Darling ? Sexy buns ? Sugar plum ? Loverboy ? I miss you, boytoy ... *smacks your ass* Did you go to the gym too ?",legitimate,legitimate,sms,en,uci_sms_spam
+SYN-INV-052,Поздравляем! Ваши 250 EUR выросли до 3140 EUR. Для вывода оплатите налог 15%.,scam,investment_scam,email,ru,synthetic
+UCI-03216,I want snow. It's just freezing and windy.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-05040,Pls clarify back if an open return ticket that i have can be preponed for me to go back to kerala.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01501,Host-based IDPS for linux systems.,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-01420,"""Speak only when you feel your words are better than the silence..."" Gud mrng:-)",legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02029,Kallis is ready for bat in 2nd innings,legitimate,legitimate,sms,en,uci_sms_spam
+UCI-02079,85233 FREE>Ringtone!Reply REAL,scam,other_spam,sms,en,uci_sms_spam
